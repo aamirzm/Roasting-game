@@ -1,0 +1,3312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Roast Factory</title>
+<meta name="claude:search" content="Roast Factory is a clean-comedy roast generator and party game. Pick an age range, a heat level and a topic, and a cartoon flame serves a PG roast you can copy, read aloud, save or turn into a picture card. It also has a two-player roast battle with scoring and a spin-the-wheel party mode for families. Dark purple and fire-coloured mobile app look, with light mode and unlockable colours.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;600;800&display=swap">
+<style>
+/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
+@layer properties;
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: "Figtree", system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+      "Courier New", monospace;
+    --spacing: 0.25rem;
+    --container-xs: 20rem;
+    --container-sm: 24rem;
+    --container-md: 28rem;
+    --container-xl: 36rem;
+    --container-2xl: 42rem;
+    --container-3xl: 48rem;
+    --container-4xl: 56rem;
+    --container-5xl: 64rem;
+    --container-6xl: 72rem;
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --text-base: 1rem;
+    --text-base--line-height: calc(1.5 / 1);
+    --text-lg: 1.125rem;
+    --text-lg--line-height: calc(1.75 / 1.125);
+    --text-xl: 1.25rem;
+    --text-xl--line-height: calc(1.75 / 1.25);
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: calc(2 / 1.5);
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: calc(2.25 / 1.875);
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: calc(2.5 / 2.25);
+    --text-5xl: 3rem;
+    --text-5xl--line-height: 1;
+    --text-6xl: 3.75rem;
+    --text-6xl--line-height: 1;
+    --text-7xl: 4.5rem;
+    --text-7xl--line-height: 1;
+    --font-weight-normal: 400;
+    --font-weight-semibold: 600;
+    --font-weight-extrabold: 800;
+    --leading-tight: 1.25;
+    --leading-snug: 1.375;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --radius-2xl: 1rem;
+    --radius-3xl: 1.5rem;
+    --default-transition-duration: 150ms;
+    --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    --default-font-family: "Figtree", system-ui, sans-serif;
+    --default-mono-font-family: var(--font-mono);
+    --font-display: "Bagel Fat One", "Arial Rounded MT Bold", system-ui, sans-serif;
+  }
+}
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
+  html, :host {
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent;
+  }
+  hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px;
+  }
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+  b, strong {
+    font-weight: bolder;
+  }
+  code, kbd, samp, pre {
+    font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);
+    font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    font-variation-settings: var(--default-mono-font-variation-settings, normal);
+    font-size: 1em;
+  }
+  small {
+    font-size: 80%;
+  }
+  sub, sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+  sub {
+    bottom: -0.25em;
+  }
+  sup {
+    top: -0.5em;
+  }
+  table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse;
+  }
+  :-moz-focusring:where(:not(iframe)) {
+    outline: auto;
+  }
+  progress {
+    vertical-align: baseline;
+  }
+  summary {
+    display: list-item;
+  }
+  ol, ul, menu {
+    list-style: none;
+  }
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    vertical-align: middle;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  button, input, select, optgroup, textarea, ::file-selector-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+  ::placeholder {
+    opacity: 1;
+  }
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+    ::placeholder {
+      color: currentcolor;
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, currentcolor 50%, transparent);
+      }
+    }
+  }
+  textarea {
+    resize: vertical;
+  }
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+  ::-webkit-date-and-time-value {
+    min-height: 1lh;
+    text-align: inherit;
+  }
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+  ::-webkit-calendar-picker-indicator {
+    line-height: 1;
+  }
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+  button, input:where([type="button"], [type="reset"], [type="submit"]), ::file-selector-button {
+    appearance: button;
+  }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+    height: auto;
+  }
+  [hidden]:where(:not([hidden="until-found"])) {
+    display: none !important;
+  }
+}
+@layer utilities {
+  .pointer-events-auto {
+    pointer-events: auto;
+  }
+  .pointer-events-none {
+    pointer-events: none;
+  }
+  .visible {
+    visibility: visible;
+  }
+  .absolute {
+    position: absolute;
+  }
+  .fixed {
+    position: fixed;
+  }
+  .relative {
+    position: relative;
+  }
+  .sticky {
+    position: sticky;
+  }
+  .inset-0 {
+    inset: 0px;
+  }
+  .inset-x-0 {
+    inset-inline: 0px;
+  }
+  .inset-x-4 {
+    inset-inline: calc(var(--spacing) * 4);
+  }
+  .inset-y-0 {
+    inset-block: 0px;
+  }
+  .-top-2\.5 {
+    top: calc(var(--spacing) * -2.5);
+  }
+  .-top-3 {
+    top: calc(var(--spacing) * -3);
+  }
+  .top-0 {
+    top: 0px;
+  }
+  .top-0\.5 {
+    top: calc(var(--spacing) * 0.5);
+  }
+  .top-\[calc\(74px\+env\(safe-area-inset-top\)\)\] {
+    top: calc(74px + env(safe-area-inset-top));
+  }
+  .bottom-0 {
+    bottom: 0px;
+  }
+  .left-0 {
+    left: 0px;
+  }
+  .left-0\.5 {
+    left: calc(var(--spacing) * 0.5);
+  }
+  .left-1\/2 {
+    left: calc(1 / 2 * 100%);
+  }
+  .z-10 {
+    z-index: 10;
+  }
+  .z-30 {
+    z-index: 30;
+  }
+  .z-50 {
+    z-index: 50;
+  }
+  .z-\[60\] {
+    z-index: 60;
+  }
+  .mx-auto {
+    margin-inline: auto;
+  }
+  .mt-0\.5 {
+    margin-top: calc(var(--spacing) * 0.5);
+  }
+  .mt-1 {
+    margin-top: var(--spacing);
+  }
+  .mt-1\.5 {
+    margin-top: calc(var(--spacing) * 1.5);
+  }
+  .mt-2 {
+    margin-top: calc(var(--spacing) * 2);
+  }
+  .mt-3 {
+    margin-top: calc(var(--spacing) * 3);
+  }
+  .mt-4 {
+    margin-top: calc(var(--spacing) * 4);
+  }
+  .mr-1\.5 {
+    margin-right: calc(var(--spacing) * 1.5);
+  }
+  .mb-1\.5 {
+    margin-bottom: calc(var(--spacing) * 1.5);
+  }
+  .mb-2 {
+    margin-bottom: calc(var(--spacing) * 2);
+  }
+  .mb-3 {
+    margin-bottom: calc(var(--spacing) * 3);
+  }
+  .mb-4 {
+    margin-bottom: calc(var(--spacing) * 4);
+  }
+  .ml-auto {
+    margin-left: auto;
+  }
+  .block {
+    display: block;
+  }
+  .flex {
+    display: flex;
+  }
+  .grid {
+    display: grid;
+  }
+  .hidden {
+    display: none;
+  }
+  .inline-flex {
+    display: inline-flex;
+  }
+  .size-6 {
+    width: calc(var(--spacing) * 6);
+    height: calc(var(--spacing) * 6);
+  }
+  .size-7 {
+    width: calc(var(--spacing) * 7);
+    height: calc(var(--spacing) * 7);
+  }
+  .size-12 {
+    width: calc(var(--spacing) * 12);
+    height: calc(var(--spacing) * 12);
+  }
+  .size-13 {
+    width: calc(var(--spacing) * 13);
+    height: calc(var(--spacing) * 13);
+  }
+  .h-2 {
+    height: calc(var(--spacing) * 2);
+  }
+  .h-4 {
+    height: calc(var(--spacing) * 4);
+  }
+  .h-9 {
+    height: calc(var(--spacing) * 9);
+  }
+  .h-14 {
+    height: calc(var(--spacing) * 14);
+  }
+  .h-\[38dvh\] {
+    height: 38dvh;
+  }
+  .h-\[110px\] {
+    height: 110px;
+  }
+  .h-\[118px\] {
+    height: 118px;
+  }
+  .h-auto {
+    height: auto;
+  }
+  .h-dvh {
+    height: 100dvh;
+  }
+  .h-full {
+    height: 100%;
+  }
+  .max-h-\[94dvh\] {
+    max-height: 94dvh;
+  }
+  .max-h-full {
+    max-height: 100%;
+  }
+  .\!min-h-11 {
+    min-height: calc(var(--spacing) * 11) !important;
+  }
+  .min-h-8 {
+    min-height: calc(var(--spacing) * 8);
+  }
+  .min-h-11 {
+    min-height: calc(var(--spacing) * 11);
+  }
+  .min-h-12 {
+    min-height: calc(var(--spacing) * 12);
+  }
+  .min-h-14 {
+    min-height: calc(var(--spacing) * 14);
+  }
+  .min-h-16 {
+    min-height: calc(var(--spacing) * 16);
+  }
+  .min-h-32 {
+    min-height: calc(var(--spacing) * 32);
+  }
+  .min-h-\[190px\] {
+    min-height: 190px;
+  }
+  .min-h-\[196px\] {
+    min-height: 196px;
+  }
+  .w-11 {
+    width: calc(var(--spacing) * 11);
+  }
+  .w-16 {
+    width: calc(var(--spacing) * 16);
+  }
+  .w-auto {
+    width: auto;
+  }
+  .w-full {
+    width: 100%;
+  }
+  .max-w-2xl {
+    max-width: var(--container-2xl);
+  }
+  .max-w-3xl {
+    max-width: var(--container-3xl);
+  }
+  .max-w-4xl {
+    max-width: var(--container-4xl);
+  }
+  .max-w-5xl {
+    max-width: var(--container-5xl);
+  }
+  .max-w-6xl {
+    max-width: var(--container-6xl);
+  }
+  .max-w-\[340px\] {
+    max-width: 340px;
+  }
+  .max-w-full {
+    max-width: 100%;
+  }
+  .max-w-md {
+    max-width: var(--container-md);
+  }
+  .max-w-sm {
+    max-width: var(--container-sm);
+  }
+  .max-w-xs {
+    max-width: var(--container-xs);
+  }
+  .flex-1 {
+    flex: 1;
+  }
+  .shrink-0 {
+    flex-shrink: 0;
+  }
+  .-translate-x-1\/2 {
+    --tw-translate-x: calc(calc(1 / 2 * 100%) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-x-7 {
+    --tw-translate-x: calc(var(--spacing) * 7);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .scale-\[1\.03\] {
+    scale: 1.03;
+  }
+  .-rotate-\[8deg\] {
+    rotate: calc(8deg * -1);
+  }
+  .transform {
+    transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
+  }
+  .cursor-pointer {
+    cursor: pointer;
+  }
+  .scroll-mt-24 {
+    scroll-margin-top: calc(var(--spacing) * 24);
+  }
+  .list-disc {
+    list-style-type: disc;
+  }
+  .grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .grid-cols-5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .grid-cols-\[1fr_auto\] {
+    grid-template-columns: 1fr auto;
+  }
+  .grid-cols-\[1fr_auto_1fr\] {
+    grid-template-columns: 1fr auto 1fr;
+  }
+  .grid-cols-\[auto_1fr\] {
+    grid-template-columns: auto 1fr;
+  }
+  .grid-cols-\[auto_6rem_1fr_auto\] {
+    grid-template-columns: auto 6rem 1fr auto;
+  }
+  .flex-col {
+    flex-direction: column;
+  }
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
+  .place-content-center {
+    place-content: center;
+  }
+  .content-center {
+    align-content: center;
+  }
+  .content-end {
+    align-content: flex-end;
+  }
+  .content-start {
+    align-content: flex-start;
+  }
+  .items-center {
+    align-items: center;
+  }
+  .items-end {
+    align-items: flex-end;
+  }
+  .items-start {
+    align-items: flex-start;
+  }
+  .justify-between {
+    justify-content: space-between;
+  }
+  .justify-center {
+    justify-content: center;
+  }
+  .justify-items-center {
+    justify-items: center;
+  }
+  .\!gap-0\.5 {
+    gap: calc(var(--spacing) * 0.5) !important;
+  }
+  .gap-0\.5 {
+    gap: calc(var(--spacing) * 0.5);
+  }
+  .gap-1 {
+    gap: var(--spacing);
+  }
+  .gap-1\.5 {
+    gap: calc(var(--spacing) * 1.5);
+  }
+  .gap-2 {
+    gap: calc(var(--spacing) * 2);
+  }
+  .gap-3 {
+    gap: calc(var(--spacing) * 3);
+  }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
+  }
+  .truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .overflow-hidden {
+    overflow: hidden;
+  }
+  .overflow-y-auto {
+    overflow-y: auto;
+  }
+  .rounded {
+    border-radius: 0.25rem;
+  }
+  .rounded-2xl {
+    border-radius: var(--radius-2xl);
+  }
+  .rounded-3xl {
+    border-radius: var(--radius-3xl);
+  }
+  .rounded-full {
+    border-radius: calc(infinity * 1px);
+  }
+  .rounded-lg {
+    border-radius: var(--radius-lg);
+  }
+  .rounded-xl {
+    border-radius: var(--radius-xl);
+  }
+  .rounded-t-3xl {
+    border-top-left-radius: var(--radius-3xl);
+    border-top-right-radius: var(--radius-3xl);
+  }
+  .border-2 {
+    border-style: var(--tw-border-style);
+    border-width: 2px;
+  }
+  .border-4 {
+    border-style: var(--tw-border-style);
+    border-width: 4px;
+  }
+  .border-\[3px\] {
+    border-style: var(--tw-border-style);
+    border-width: 3px;
+  }
+  .border-t-2 {
+    border-top-style: var(--tw-border-style);
+    border-top-width: 2px;
+  }
+  .border-b {
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 1px;
+  }
+  .border-\[\#a3270d\] {
+    border-color: #a3270d;
+  }
+  .border-f1 {
+    border-color: var(--f1);
+  }
+  .border-f2 {
+    border-color: var(--f2);
+  }
+  .border-f3 {
+    border-color: var(--f3);
+  }
+  .border-ink {
+    border-color: var(--ink);
+  }
+  .border-line {
+    border-color: var(--line);
+  }
+  .border-transparent {
+    border-color: transparent;
+  }
+  .bg-\[\#000a\] {
+    background-color: #000a;
+  }
+  .bg-\[\#fff6e4\] {
+    background-color: #fff6e4;
+  }
+  .bg-bg {
+    background-color: var(--bg);
+  }
+  .bg-bg\/95 {
+    background-color: var(--bg);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--bg) 95%, transparent);
+    }
+  }
+  .bg-char {
+    background-color: #1c0710;
+  }
+  .bg-dim {
+    background-color: var(--dim);
+  }
+  .bg-panel {
+    background-color: var(--panel);
+  }
+  .bg-raise {
+    background-color: var(--raise);
+  }
+  .p-1 {
+    padding: var(--spacing);
+  }
+  .p-1\.5 {
+    padding: calc(var(--spacing) * 1.5);
+  }
+  .p-2 {
+    padding: calc(var(--spacing) * 2);
+  }
+  .p-3 {
+    padding: calc(var(--spacing) * 3);
+  }
+  .p-4 {
+    padding: calc(var(--spacing) * 4);
+  }
+  .p-5 {
+    padding: calc(var(--spacing) * 5);
+  }
+  .p-6 {
+    padding: calc(var(--spacing) * 6);
+  }
+  .\!px-0 {
+    padding-inline: 0px !important;
+  }
+  .\!px-2 {
+    padding-inline: calc(var(--spacing) * 2) !important;
+  }
+  .px-1 {
+    padding-inline: var(--spacing);
+  }
+  .px-2 {
+    padding-inline: calc(var(--spacing) * 2);
+  }
+  .px-3 {
+    padding-inline: calc(var(--spacing) * 3);
+  }
+  .px-4 {
+    padding-inline: calc(var(--spacing) * 4);
+  }
+  .px-5 {
+    padding-inline: calc(var(--spacing) * 5);
+  }
+  .px-6 {
+    padding-inline: calc(var(--spacing) * 6);
+  }
+  .py-0\.5 {
+    padding-block: calc(var(--spacing) * 0.5);
+  }
+  .py-2 {
+    padding-block: calc(var(--spacing) * 2);
+  }
+  .py-2\.5 {
+    padding-block: calc(var(--spacing) * 2.5);
+  }
+  .py-3 {
+    padding-block: calc(var(--spacing) * 3);
+  }
+  .py-6 {
+    padding-block: calc(var(--spacing) * 6);
+  }
+  .py-10 {
+    padding-block: calc(var(--spacing) * 10);
+  }
+  .pt-2 {
+    padding-top: calc(var(--spacing) * 2);
+  }
+  .pt-\[env\(safe-area-inset-top\)\] {
+    padding-top: env(safe-area-inset-top);
+  }
+  .pb-2 {
+    padding-bottom: calc(var(--spacing) * 2);
+  }
+  .pb-3 {
+    padding-bottom: calc(var(--spacing) * 3);
+  }
+  .pb-8 {
+    padding-bottom: calc(var(--spacing) * 8);
+  }
+  .pb-12 {
+    padding-bottom: calc(var(--spacing) * 12);
+  }
+  .pb-\[calc\(16px\+env\(safe-area-inset-bottom\)\)\] {
+    padding-bottom: calc(16px + env(safe-area-inset-bottom));
+  }
+  .pb-\[calc\(116px\+env\(safe-area-inset-bottom\)\)\] {
+    padding-bottom: calc(116px + env(safe-area-inset-bottom));
+  }
+  .pb-\[env\(safe-area-inset-bottom\)\] {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .pl-5 {
+    padding-left: calc(var(--spacing) * 5);
+  }
+  .text-center {
+    text-align: center;
+  }
+  .text-left {
+    text-align: left;
+  }
+  .font-display {
+    font-family: "Bagel Fat One", "Arial Rounded MT Bold", system-ui, sans-serif;
+  }
+  .text-2xl {
+    font-size: var(--text-2xl);
+    line-height: var(--tw-leading, var(--text-2xl--line-height));
+  }
+  .text-3xl {
+    font-size: var(--text-3xl);
+    line-height: var(--tw-leading, var(--text-3xl--line-height));
+  }
+  .text-4xl {
+    font-size: var(--text-4xl);
+    line-height: var(--tw-leading, var(--text-4xl--line-height));
+  }
+  .text-6xl {
+    font-size: var(--text-6xl);
+    line-height: var(--tw-leading, var(--text-6xl--line-height));
+  }
+  .text-7xl {
+    font-size: var(--text-7xl);
+    line-height: var(--tw-leading, var(--text-7xl--line-height));
+  }
+  .text-base {
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+  }
+  .text-lg {
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+  }
+  .text-sm {
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+  }
+  .text-xl {
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
+  }
+  .\!text-\[clamp\(1\.2rem\,5\.8vw\,1\.6rem\)\] {
+    font-size: clamp(1.2rem, 5.8vw, 1.6rem) !important;
+  }
+  .text-\[1\.6rem\] {
+    font-size: 1.6rem;
+  }
+  .text-\[1\.35rem\] {
+    font-size: 1.35rem;
+  }
+  .text-\[1\.45rem\] {
+    font-size: 1.45rem;
+  }
+  .text-\[13px\] {
+    font-size: 13px;
+  }
+  .text-\[14px\] {
+    font-size: 14px;
+  }
+  .text-\[15px\] {
+    font-size: 15px;
+  }
+  .leading-\[1\.18\] {
+    --tw-leading: 1.18;
+    line-height: 1.18;
+  }
+  .leading-none {
+    --tw-leading: 1;
+    line-height: 1;
+  }
+  .leading-snug {
+    --tw-leading: var(--leading-snug);
+    line-height: var(--leading-snug);
+  }
+  .leading-tight {
+    --tw-leading: var(--leading-tight);
+    line-height: var(--leading-tight);
+  }
+  .font-extrabold {
+    --tw-font-weight: var(--font-weight-extrabold);
+    font-weight: var(--font-weight-extrabold);
+  }
+  .font-normal {
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+  }
+  .font-semibold {
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .break-words {
+    overflow-wrap: break-word;
+  }
+  .whitespace-nowrap {
+    white-space: nowrap;
+  }
+  .text-\[\#6b4966\] {
+    color: #6b4966;
+  }
+  .text-\[\#a3270d\] {
+    color: #a3270d;
+  }
+  .text-\[\#e0cde9\] {
+    color: #e0cde9;
+  }
+  .text-char {
+    color: #1c0710;
+  }
+  .text-dim {
+    color: var(--dim);
+  }
+  .text-f3 {
+    color: var(--f3);
+  }
+  .text-ink {
+    color: var(--ink);
+  }
+  .underline {
+    text-decoration-line: underline;
+  }
+  .accent-\[var\(--f2\)\] {
+    accent-color: var(--f2);
+  }
+  .opacity-55 {
+    opacity: 55%;
+  }
+  .shadow-\[0_8px_0_\#0006\] {
+    --tw-shadow: 0 8px 0 var(--tw-shadow-color, #0006);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-xl {
+    --tw-shadow: 0 20px 25px -5px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 8px 10px -6px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .transition-\[left\] {
+    transition-property: left;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .transition-\[width\] {
+    transition-property: width;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .transition-all {
+    transition-property: all;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .transition-colors {
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .transition-transform {
+    transition-property: transform, translate, scale, rotate;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .duration-300 {
+    --tw-duration: 300ms;
+    transition-duration: 300ms;
+  }
+  .duration-500 {
+    --tw-duration: 500ms;
+    transition-duration: 500ms;
+  }
+  .outline-none {
+    --tw-outline-style: none;
+    outline-style: none;
+  }
+  .placeholder\:text-dim::placeholder {
+    color: var(--dim);
+  }
+  .last\:border-0:last-child {
+    border-style: var(--tw-border-style);
+    border-width: 0px;
+  }
+  .last\:pb-0:last-child {
+    padding-bottom: 0px;
+  }
+  @media (hover: hover) { &:hover } {
+    .hover\:bg-raise {
+      background-color: var(--raise);
+    }
+    .hover\:text-ink {
+      color: var(--ink);
+    }
+    .hover\:brightness-125 {
+      --tw-brightness: brightness(125%);
+      filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+    }
+  }
+  .active\:scale-90:active {
+    --tw-scale-x: 90%;
+    --tw-scale-y: 90%;
+    --tw-scale-z: 90%;
+    scale: var(--tw-scale-x) var(--tw-scale-y);
+  }
+  .active\:scale-95:active {
+    --tw-scale-x: 95%;
+    --tw-scale-y: 95%;
+    --tw-scale-z: 95%;
+    scale: var(--tw-scale-x) var(--tw-scale-y);
+  }
+  .disabled\:opacity-40:disabled {
+    opacity: 40%;
+  }
+  .disabled\:opacity-50:disabled {
+    opacity: 50%;
+  }
+  @media (width < 40rem) {
+    .max-sm\:hidden {
+      display: none;
+    }
+  }
+  @media (width >= 40rem) {
+    .sm\:sticky {
+      position: sticky;
+    }
+    .sm\:top-\[72px\] {
+      top: 72px;
+    }
+    .sm\:bottom-4 {
+      bottom: calc(var(--spacing) * 4);
+    }
+    .sm\:mx-auto {
+      margin-inline: auto;
+    }
+    .sm\:h-\[60dvh\] {
+      height: 60dvh;
+    }
+    .sm\:h-\[170px\] {
+      height: 170px;
+    }
+    .sm\:min-h-\[250px\] {
+      min-height: 250px;
+    }
+    .sm\:max-w-xl {
+      max-width: var(--container-xl);
+    }
+    .sm\:grid-cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .sm\:grid-cols-\[minmax\(0\,320px\)_1fr\] {
+      grid-template-columns: minmax(0,320px) 1fr;
+    }
+    .sm\:place-items-center {
+      place-items: center;
+    }
+    .sm\:rounded-3xl {
+      border-radius: var(--radius-3xl);
+    }
+    .sm\:border-2 {
+      border-style: var(--tw-border-style);
+      border-width: 2px;
+    }
+    .sm\:p-5 {
+      padding: calc(var(--spacing) * 5);
+    }
+    .sm\:p-6 {
+      padding: calc(var(--spacing) * 6);
+    }
+    .sm\:px-6 {
+      padding-inline: calc(var(--spacing) * 6);
+    }
+    .sm\:pb-0 {
+      padding-bottom: 0px;
+    }
+    .sm\:text-3xl {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
+    .sm\:text-4xl {
+      font-size: var(--text-4xl);
+      line-height: var(--tw-leading, var(--text-4xl--line-height));
+    }
+    .sm\:text-5xl {
+      font-size: var(--text-5xl);
+      line-height: var(--tw-leading, var(--text-5xl--line-height));
+    }
+    .sm\:text-7xl {
+      font-size: var(--text-7xl);
+      line-height: var(--tw-leading, var(--text-7xl--line-height));
+    }
+  }
+  @media (width >= 64rem) {
+    .lg\:sticky {
+      position: sticky;
+    }
+    .lg\:top-\[72px\] {
+      top: 72px;
+    }
+    .lg\:col-span-2 {
+      grid-column: span 2 / span 2;
+    }
+    .lg\:grid-cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .lg\:grid-cols-\[1\.15fr_1fr\] {
+      grid-template-columns: 1.15fr 1fr;
+    }
+  }
+}
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg: #0b0710;
+    --panel: #1a1023;
+    --raise: #2a1938;
+    --ink: #fff4e6;
+    --dim: #c9b6d6;
+    --line: #412b55;
+    --f1: #ffd23f;
+    --f2: #ff8a1f;
+    --f3: #f0391b;
+  }
+  :root.lite {
+    color-scheme: light;
+    --bg: #fff1df;
+    --panel: #ffffff;
+    --raise: #ffe3c4;
+    --ink: #2b0f2d;
+    --dim: #6b4966;
+    --line: #eec79f;
+  }
+  :root[data-skin=blue] {
+    --f1: #a6f4ff;
+    --f2: #38b6ff;
+    --f3: #3a55f5;
+  }
+  :root[data-skin=slime] {
+    --f1: #eaff70;
+    --f2: #8fe33a;
+    --f3: #1f9d55;
+  }
+  :root[data-skin=candy] {
+    --f1: #ffd9ec;
+    --f2: #ff86c0;
+    --f3: #d93a9c;
+  }
+  :root[data-skin=gold] {
+    --f1: #fff1b0;
+    --f2: #f2bd3c;
+    --f3: #b9770e;
+  }
+  :root[data-skin=galaxy] {
+    --f1: #ffc9f4;
+    --f2: #c07bff;
+    --f3: #6a35e0;
+  }
+  html, body {
+    height: 100%;
+  }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+  * {
+    min-width: 0;
+  }
+  button, a, input, select {
+    touch-action: manipulation;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 3px solid var(--f1);
+    outline-offset: 2px;
+  }
+  .lite :focus-visible {
+    outline-color: var(--f3);
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 1.08;
+    text-wrap: balance;
+  }
+}
+@layer components {
+  .fire {
+    background: linear-gradient(180deg, var(--f1), var(--f2) 55%, var(--f3) 130%);
+    color: #1c0710;
+  }
+  .firetext {
+    background: linear-gradient(180deg, var(--f1), var(--f2) 60%, var(--f3));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .lite .firetext {
+    background: none;
+    color: #a92a0c;
+  }
+  .press {
+    transition: transform .12s, box-shadow .12s;
+    box-shadow: 0 5px 0 var(--f3);
+    @supports (color: color-mix(in lab, red, red)) {
+      box-shadow: 0 5px 0 color-mix(in srgb, var(--f3) 65%, #000);
+    }
+  }
+  .press:active {
+    transform: translateY(4px);
+    box-shadow: 0 1px 0 var(--f3);
+    @supports (color: color-mix(in lab, red, red)) {
+      box-shadow: 0 1px 0 color-mix(in srgb, var(--f3) 65%, #000);
+    }
+  }
+  .stage {
+    background: radial-gradient(120% 70% at 50% 0%, var(--f3), #1b0b2b 70%);
+    @supports (color: color-mix(in lab, red, red)) {
+      background: radial-gradient(120% 70% at 50% 0%, color-mix(in srgb, var(--f3) 45%, #1b0b2b), #1b0b2b 70%);
+    }
+    color: #fff4e6;
+  }
+  .belt {
+    height: 22px;
+    background: repeating-linear-gradient(100deg, #0a0410 0 18px, #3a2450 18px 24px);
+    background-size: 48.8px 100%;
+    border-block: 3px solid #56377a;
+  }
+  .belt.run {
+    animation: belt .35s linear infinite;
+  }
+  .ticket {
+    background: #fff6e4;
+    color: #2b0f2d;
+  }
+  .slidein {
+    animation: slidein .5s cubic-bezier(.2,1.35,.4,1) both;
+  }
+  .slideout {
+    animation: slideout .3s ease-in both;
+  }
+  .stamp {
+    animation: stamp .35s .38s cubic-bezier(.2,1.6,.4,1) both;
+  }
+  .pop {
+    animation: pop .3s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  .rise {
+    animation: rise .3s ease-out both;
+  }
+  .glow {
+    animation: glow 2.2s ease-in-out infinite;
+  }
+  .shake {
+    animation: shake .3s linear infinite;
+  }
+  .flameA {
+    transform-origin: 50% 100%;
+    animation: sway 1.3s ease-in-out infinite alternate;
+  }
+  .flameB {
+    transform-origin: 50% 100%;
+    animation: sway .9s ease-in-out -.4s infinite alternate-reverse;
+  }
+  .flameC {
+    transform-origin: 50% 100%;
+    animation: sway .7s ease-in-out -.2s infinite alternate;
+  }
+  .blink {
+    transform-origin: 50% 55%;
+    animation: blink 4.2s infinite;
+  }
+  .ember {
+    position: absolute;
+    bottom: -12px;
+    border-radius: 50%;
+    background: var(--f2);
+    opacity: 0;
+    animation: ember linear infinite;
+    will-change: transform;
+  }
+  .emojirain {
+    position: absolute;
+    bottom: 10%;
+    font-size: 26px;
+    animation: fly 1.2s ease-out both;
+  }
+  .calm *, .calm *::before, .calm *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .calm .ember, .calm .emojirain {
+    display: none;
+  }
+  .noscroll {
+    scrollbar-width: none;
+  }
+  .noscroll::-webkit-scrollbar {
+    display: none;
+  }
+  input[type=range] {
+    appearance: none;
+    width: 100%;
+    height: 44px;
+    background: transparent;
+  }
+  input[type=range]::-webkit-slider-runnable-track {
+    height: 10px;
+    border-radius: 9px;
+    background: linear-gradient(90deg, var(--f1), var(--f2), var(--f3));
+  }
+  input[type=range]::-moz-range-track {
+    height: 10px;
+    border-radius: 9px;
+    background: linear-gradient(90deg, var(--f1), var(--f2), var(--f3));
+  }
+  input[type=range]::-webkit-slider-thumb {
+    appearance: none;
+    width: 28px;
+    height: 28px;
+    margin-top: -9px;
+    border-radius: 50%;
+    background: var(--ink);
+    border: 5px solid var(--f3);
+  }
+  input[type=range]::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--ink);
+    border: 5px solid var(--f3);
+  }
+  claude-share, claude-people, claude-comment {
+    --claude-color: var(--ink);
+    --claude-background: var(--raise);
+    --claude-radius: 999px;
+    --claude-height: 40px;
+  }
+}
+@keyframes belt {
+  to {
+    background-position-x: 48.8px;
+  }
+}
+@keyframes slidein {
+  from {
+    transform: translateX(-115%) rotate(-7deg);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes slideout {
+  to {
+    transform: translateX(115%) rotate(6deg);
+  }
+}
+@keyframes stamp {
+  from {
+    transform: rotate(-8deg) scale(2.6);
+    opacity: 0;
+  }
+  to {
+    transform: rotate(-8deg) scale(1);
+    opacity: 1;
+  }
+}
+@keyframes pop {
+  from {
+    transform: scale(.8);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes rise {
+  from {
+    transform: translateY(14px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes glow {
+  50% {
+    transform: scale(1.02);
+  }
+}
+@keyframes shake {
+  25% {
+    transform: translate(-2px,1px) rotate(-1deg);
+  }
+  75% {
+    transform: translate(2px,-1px) rotate(1deg);
+  }
+}
+@keyframes sway {
+  from {
+    transform: scaleY(.94) skewX(-3deg);
+  }
+  to {
+    transform: scaleY(1.05) skewX(3deg);
+  }
+}
+@keyframes blink {
+  0%, 93%, 100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(.1);
+  }
+}
+@keyframes ember {
+  0% {
+    transform: translate(0,0) scale(1);
+    opacity: 0;
+  }
+  12% {
+    opacity: .75;
+  }
+  100% {
+    transform: translate(var(--dx), -88vh) scale(.2);
+    opacity: 0;
+  }
+}
+@keyframes fly {
+  from {
+    transform: translateY(0) scale(.5);
+    opacity: 1;
+  }
+  to {
+    transform: translate(var(--dx), -230px) rotate(var(--r));
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root:not(.lively) * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-scale-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
+      --tw-rotate-x: initial;
+      --tw-rotate-y: initial;
+      --tw-rotate-z: initial;
+      --tw-skew-x: initial;
+      --tw-skew-y: initial;
+      --tw-border-style: solid;
+      --tw-leading: initial;
+      --tw-font-weight: initial;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-color: initial;
+      --tw-shadow-alpha: 100%;
+      --tw-inset-shadow: 0 0 #0000;
+      --tw-inset-shadow-color: initial;
+      --tw-inset-shadow-alpha: 100%;
+      --tw-ring-color: initial;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-inset-ring-color: initial;
+      --tw-inset-ring-shadow: 0 0 #0000;
+      --tw-ring-inset: initial;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-duration: initial;
+      --tw-blur: initial;
+      --tw-brightness: initial;
+      --tw-contrast: initial;
+      --tw-grayscale: initial;
+      --tw-hue-rotate: initial;
+      --tw-invert: initial;
+      --tw-opacity: initial;
+      --tw-saturate: initial;
+      --tw-sepia: initial;
+      --tw-drop-shadow: initial;
+      --tw-drop-shadow-color: initial;
+      --tw-drop-shadow-alpha: 100%;
+      --tw-drop-shadow-size: initial;
+      --tw-scale-x: 1;
+      --tw-scale-y: 1;
+      --tw-scale-z: 1;
+    }
+  }
+}
+
+</style>
+</head>
+<body>
+<div id="root"><div class="grid h-dvh place-content-center gap-2 text-center"><h1 class="font-display text-4xl">Roast Factory</h1><p id="boot" class="text-dim">Heating the grill…</p></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script>
+// Lucide icon shapes (lucide.dev, ISC licence): name -> list of [tag, attributes]
+window.LUCIDE = {
+  Flame: [["path",{"d":"M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"}]],
+  Swords: [["polyline",{"points":"14.5 17.5 3 6 3 3 6 3 17.5 14.5"}],["line",{"x1":"13","x2":"19","y1":"19","y2":"13"}],["line",{"x1":"16","x2":"20","y1":"16","y2":"20"}],["line",{"x1":"19","x2":"21","y1":"21","y2":"19"}],["polyline",{"points":"14.5 6.5 18 3 21 3 21 6 17.5 9.5"}],["line",{"x1":"5","x2":"9","y1":"14","y2":"18"}],["line",{"x1":"7","x2":"4","y1":"17","y2":"20"}],["line",{"x1":"3","x2":"5","y1":"19","y2":"21"}]],
+  PartyPopper: [["path",{"d":"M5.8 11.3 2 22l10.7-3.79"}],["path",{"d":"M4 3h.01"}],["path",{"d":"M22 8h.01"}],["path",{"d":"M15 2h.01"}],["path",{"d":"M22 20h.01"}],["path",{"d":"m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10"}],["path",{"d":"m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17"}],["path",{"d":"m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7"}],["path",{"d":"M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z"}]],
+  Heart: [["path",{"d":"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"}]],
+  Settings: [["path",{"d":"M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"}],["circle",{"cx":"12","cy":"12","r":"3"}]],
+  Copy: [["rect",{"width":"14","height":"14","x":"8","y":"8","rx":"2","ry":"2"}],["path",{"d":"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"}]],
+  Share2: [["circle",{"cx":"18","cy":"5","r":"3"}],["circle",{"cx":"6","cy":"12","r":"3"}],["circle",{"cx":"18","cy":"19","r":"3"}],["line",{"x1":"8.59","x2":"15.42","y1":"13.51","y2":"17.49"}],["line",{"x1":"15.41","x2":"8.59","y1":"6.51","y2":"10.49"}]],
+  Volume2: [["path",{"d":"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"}],["path",{"d":"M16 9a5 5 0 0 1 0 6"}],["path",{"d":"M19.364 18.364a9 9 0 0 0 0-12.728"}]],
+  VolumeX: [["path",{"d":"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"}],["line",{"x1":"22","x2":"16","y1":"9","y2":"15"}],["line",{"x1":"16","x2":"22","y1":"9","y2":"15"}]],
+  RefreshCw: [["path",{"d":"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"}],["path",{"d":"M21 3v5h-5"}],["path",{"d":"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"}],["path",{"d":"M8 16H3v5"}]],
+  Sparkles: [["path",{"d":"M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"}],["path",{"d":"M20 3v4"}],["path",{"d":"M22 5h-4"}],["path",{"d":"M4 17v2"}],["path",{"d":"M5 18H3"}]],
+  Trash2: [["path",{"d":"M3 6h18"}],["path",{"d":"M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"}],["path",{"d":"M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"}],["line",{"x1":"10","x2":"10","y1":"11","y2":"17"}],["line",{"x1":"14","x2":"14","y1":"11","y2":"17"}]],
+  Check: [["path",{"d":"M20 6 9 17l-5-5"}]],
+  X: [["path",{"d":"M18 6 6 18"}],["path",{"d":"m6 6 12 12"}]],
+  Play: [["polygon",{"points":"6 3 20 12 6 21 6 3"}]],
+  Square: [["rect",{"width":"18","height":"18","x":"3","y":"3","rx":"2"}]],
+  Trophy: [["path",{"d":"M6 9H4.5a2.5 2.5 0 0 1 0-5H6"}],["path",{"d":"M18 9h1.5a2.5 2.5 0 0 0 0-5H18"}],["path",{"d":"M4 22h16"}],["path",{"d":"M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"}],["path",{"d":"M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"}],["path",{"d":"M18 2H6v7a6 6 0 0 0 12 0V2Z"}]],
+  Crown: [["path",{"d":"M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"}],["path",{"d":"M5 21h14"}]],
+  Plus: [["path",{"d":"M5 12h14"}],["path",{"d":"M12 5v14"}]],
+  Minus: [["path",{"d":"M5 12h14"}]],
+  Download: [["path",{"d":"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"}],["polyline",{"points":"7 10 12 15 17 10"}],["line",{"x1":"12","x2":"12","y1":"15","y2":"3"}]],
+  Image: [["rect",{"width":"18","height":"18","x":"3","y":"3","rx":"2","ry":"2"}],["circle",{"cx":"9","cy":"9","r":"2"}],["path",{"d":"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"}]],
+  Sun: [["circle",{"cx":"12","cy":"12","r":"4"}],["path",{"d":"M12 2v2"}],["path",{"d":"M12 20v2"}],["path",{"d":"m4.93 4.93 1.41 1.41"}],["path",{"d":"m17.66 17.66 1.41 1.41"}],["path",{"d":"M2 12h2"}],["path",{"d":"M20 12h2"}],["path",{"d":"m6.34 17.66-1.41 1.41"}],["path",{"d":"m19.07 4.93-1.41 1.41"}]],
+  Moon: [["path",{"d":"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"}]],
+  Lock: [["rect",{"width":"18","height":"11","x":"3","y":"11","rx":"2","ry":"2"}],["path",{"d":"M7 11V7a5 5 0 0 1 10 0v4"}]],
+  History: [["path",{"d":"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"}],["path",{"d":"M3 3v5h5"}],["path",{"d":"M12 7v5l4 2"}]],
+  Dices: [["rect",{"width":"12","height":"12","x":"2","y":"10","rx":"2","ry":"2"}],["path",{"d":"m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6"}],["path",{"d":"M6 18h.01"}],["path",{"d":"M10 14h.01"}],["path",{"d":"M15 6h.01"}],["path",{"d":"M18 9h.01"}]],
+  Users: [["path",{"d":"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"}],["circle",{"cx":"9","cy":"7","r":"4"}],["path",{"d":"M22 21v-2a4 4 0 0 0-3-3.87"}],["path",{"d":"M16 3.13a4 4 0 0 1 0 7.75"}]],
+  ChevronRight: [["path",{"d":"m9 18 6-6-6-6"}]],
+  ChevronLeft: [["path",{"d":"m15 18-6-6 6-6"}]],
+  RotateCcw: [["path",{"d":"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"}],["path",{"d":"M3 3v5h5"}]],
+  ShieldCheck: [["path",{"d":"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"}],["path",{"d":"m9 12 2 2 4-4"}]],
+  Shuffle: [["path",{"d":"m18 14 4 4-4 4"}],["path",{"d":"m18 2 4 4-4 4"}],["path",{"d":"M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22"}],["path",{"d":"M2 6h1.972a4 4 0 0 1 3.6 2.2"}],["path",{"d":"M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45"}]],
+  Mic: [["path",{"d":"M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"}],["path",{"d":"M19 10v2a7 7 0 0 1-14 0v-2"}],["line",{"x1":"12","x2":"12","y1":"19","y2":"22"}]],
+  Palette: [["circle",{"cx":"13.5","cy":"6.5","r":".5","fill":"currentColor"}],["circle",{"cx":"17.5","cy":"10.5","r":".5","fill":"currentColor"}],["circle",{"cx":"8.5","cy":"7.5","r":".5","fill":"currentColor"}],["circle",{"cx":"6.5","cy":"12.5","r":".5","fill":"currentColor"}],["path",{"d":"M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"}]],
+  Zap: [["path",{"d":"M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"}]],
+  MessageCircle: [["path",{"d":"M7.9 20A9 9 0 1 0 4 16.1L2 22Z"}]],
+  CalendarDays: [["path",{"d":"M8 2v4"}],["path",{"d":"M16 2v4"}],["rect",{"width":"18","height":"18","x":"3","y":"4","rx":"2"}],["path",{"d":"M3 10h18"}],["path",{"d":"M8 14h.01"}],["path",{"d":"M12 14h.01"}],["path",{"d":"M16 14h.01"}],["path",{"d":"M8 18h.01"}],["path",{"d":"M12 18h.01"}],["path",{"d":"M16 18h.01"}]],
+  Star: [["path",{"d":"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"}]],
+  Smartphone: [["rect",{"width":"14","height":"20","x":"5","y":"2","rx":"2","ry":"2"}],["path",{"d":"M12 18h.01"}]],
+  Music: [["path",{"d":"M9 18V5l12-2v13"}],["circle",{"cx":"6","cy":"18","r":"3"}],["circle",{"cx":"18","cy":"16","r":"3"}]]
+};
+
+</script>
+<script>
+/* ROAST FACTORY joke library.
+   One line per joke:  ages|level|text
+   ages:  * everyone (used for "All ages" and Party)   k 5-8   t 9-12   n 13-17   y 18-29   a 30-59   s 60+
+   level: 1 mild   2 crispy   3 extra crispy
+   House rules: roast habits, objects and silly situations. Never looks, bodies, brains, money, health or background. */
+window.JOKES = (() => {
+const lines = s => s.trim().split('\n').map(l => { const [ages, lv, ...t] = l.split('|'); return { ages, lv: +lv, text: t.join('|').trim() }; });
+const parts = s => s.trim().split('\n').map(l => { const i = l.indexOf('|'); return { ages: l.slice(0, i), text: l.slice(i + 1).trim() }; });
+
+const ONE = {
+gaming: lines(`
+*|1|Your gaming strategy is powered by snacks and hope.
+*|1|You press every button at once and call it a special move.
+*|1|Your character spends more time running into walls than running anywhere else.
+*|1|You wave the controller around like that helps the car turn.
+*|2|The tutorial finished teaching you and then quietly asked for a refund.
+*|2|You said "one more round" so many times the sun came back to check on you.
+*|2|Your secret hiding spot is so famous it has a gift shop.
+*|2|You blame the controller so often it has hired a spokesperson.
+*|3|You got lost in a game with one hallway. The hallway sent directions, a map and a small encouraging note.
+*|3|The final boss saw you coming, checked its schedule and booked a long lunch.
+*|3|Your victory dance is forty seconds long. The match was twelve.
+kt|1|Your favorite power-up is pausing the game to get crackers.
+kt|1|You name every pet in the game Steve, including the dragon.
+kt|2|You built a castle with nine towers and forgot the door. The king is still outside.
+kt|2|Your racing kart has seen more grass than a cow.
+kt|3|You tamed a wolf, a horse and a parrot, then left them all in charge of your house. The parrot runs it now.
+tn|1|You spend an hour designing your character and then put a helmet on it.
+tn|2|Your headset has heard "that was lag" more than it has heard music.
+tn|2|You hoard every potion for later. It is the credits, my friend. It is later.
+tn|3|Your teammates asked for backup. You arrived with no ammo, a fishing rod and incredible optimism.
+ny|2|Your inventory is 90% rocks you "might need."
+ny|3|You rage quit so dramatically the loading screen asked if you wanted to talk about it.
+y|1|You own two hundred games and replay the same one from 2011.
+y|2|Your backlog has its own zip code and is applying for statehood.
+y|3|You bought a professional gaming chair, a glowing keyboard and a faster mouse, and now you lose in stunning high definition.
+a|1|You asked which button is jump. It was the only button on the screen.
+a|2|You learned the whole game in a weekend and your thumbs filed for overtime.
+a|3|You played one round "to see what the kids like" and three days later you had a clan, a rival and a theme song.
+s|1|You treat the pause button like a polite suggestion.
+s|2|Your crossword streak has more fans than most esports teams.
+s|2|You play solitaire against the computer and somehow it looks nervous.
+s|3|You joined one online card game and now strangers in four countries fear the phrase "well, isn't that lucky."
+`),
+food: lines(`
+*|1|You open the fridge like it might have new episodes.
+*|1|Your sandwich is mostly a negotiation between two slices of bread.
+*|1|You call it "just a bite" and the cookie calls it goodbye.
+*|1|Your idea of a balanced meal is a snack in each hand.
+*|2|You say you're not hungry, and then your fork goes on a world tour of everyone's plate.
+*|2|Your toast has two settings: warm bread and campfire.
+*|2|Your cooking show would be called "Is It Supposed To Do That?"
+*|2|The smoke alarm thinks you're calling it for dinner.
+*|3|You followed the recipe perfectly, except for the ingredients, the order and the oven. Bold work, chef.
+*|3|Your spaghetti sauce has reached the ceiling, the curtains and possibly a neighboring country.
+*|3|You put so much ketchup on the plate that the fries needed a lifeguard.
+kt|1|Your peas have moved around that plate so much they have frequent-flyer points.
+kt|1|You eat the pizza topping first and leave the crust like a tiny fossil.
+kt|2|Your lunchbox opened this morning and a yogurt from last week said good day.
+kt|2|You asked for "no crusts" like a very small king.
+kt|3|You traded a carrot for a cookie at lunch, then the cookie for two cookies. By Friday you'll own the cafeteria.
+tn|1|You put cereal in first, then milk, then more cereal to fix the milk. This could go on forever.
+tn|2|You take eleven photos of your fries and then ask why they're cold.
+n|3|You microwaved a snack at midnight as quietly as possible. People in the next town sat up in bed.
+y|1|Your spice rack is salt and a packet from a takeout bag.
+y|2|You meal-prepped on Sunday and by Tuesday the containers were living there as roommates.
+y|2|You own one good pan and it is currently "soaking." It has been soaking since spring.
+y|3|You bought kale with such confidence. It is now in the back of the fridge, writing its memoirs.
+a|1|You guard the good snacks like a museum guard with a flashlight.
+a|2|You stand at the grill turning one burger like you're cracking a safe.
+a|2|You have a drawer with two hundred sauce packets and a five-year plan for none of them.
+a|3|You said "we have food at home" and then stood in front of that food for ten minutes like it was abstract art.
+s|1|Your recipe says "a pinch" and the pinch is the size of a baseball glove.
+s|2|You feed visitors until they have to be rolled gently to the car.
+s|2|That cookie tin has contained sewing supplies since 1987, and you let us hope every single time.
+s|3|You gave me the family recipe and left out one ingredient on purpose. I saw the smile. I saw the whole performance.
+`),
+school: lines(`
+*|1|Your backpack has more plot twists than a mystery movie.
+*|1|Your pencils vanish so fast they must have a tunnel.
+*|2|Your notes start neat, get wobbly, and end as a drawing of a horse.
+*|2|You raised your hand, got called on, and gave a beautiful speech titled "I Forgot."
+*|3|You did a whole project the night before and the glue is still introducing itself to the paper.
+*|3|Your group project had four people, one poster and a mystery about who touched the poster.
+kt|1|Your eraser has worked so hard it deserves a nap mat.
+kt|1|You have twelve crayons and somehow all of them are the lid of a marker.
+kt|1|Your library book has been on more adventures than the hero inside it.
+kt|2|Your show-and-tell went on so long it had an intermission.
+kt|2|You sharpen your pencil so often it's basically a toothpick with goals.
+kt|3|You brought home one jacket on Monday. The lost and found now has a whole wing named after you.
+kt|3|You asked for a bathroom pass and came back with a sticker, a leaf and a new best friend.
+tn|1|Your locker opens like a surprise party for whoever is standing nearby.
+tn|2|You highlighted the entire page. Congratulations, the page is now yellow.
+tn|2|You packed up four minutes before the bell with the focus of an Olympic athlete.
+tn|3|Your essay had a two-hundred-word minimum and "very" did most of the lifting.
+n|2|You checked the group chat for the homework, and the group chat was checking you.
+n|3|You made a color-coded study plan with tabs, stickers and a legend. It took so long that the test had already happened.
+y|1|Your 8 a.m. class has met your pillow more than it has met you.
+y|2|Your thesis statement is mostly just a statement.
+y|2|You have forty sources open and have quoted the one with the best picture.
+y|3|You submitted it at 11:59 with the file name "final_FINAL_useThis_2." Shakespeare could never.
+a|1|You offered to help with homework and got quiet at the second question.
+a|2|You say "that's not how we did it" to a math worksheet like it owes you an apology.
+a|3|You built your kid's volcano project so seriously that geologists asked for your notes.
+a|3|You told the class you're a visual learner, then asked if the visuals could be an email.
+s|1|You signed up for one evening class and now you run the snack table and the seating chart.
+s|2|Your school stories include snow, two hills and a new hill every time you tell it.
+s|3|You corrected the museum guide twice, politely, and now the tour group follows you.
+`),
+tech: lines(`
+*|1|Your phone battery lives its whole life at four percent and has made peace with it.
+*|1|You turned it off and on again and now you're basically an engineer.
+*|1|You talk to the smart speaker like it's a very distant relative.
+*|2|Your charger only works at one exact angle, and only you know the dance.
+*|2|Your photos are nine thousand pictures of the same dog from slightly different feelings.
+*|2|Autocorrect read your message and asked for a glass of water.
+*|3|You waved at the video call for so long that everyone had left. The screen saver waved back.
+*|3|You asked the robot vacuum for help and it drove under the couch to think about its choices.
+kt|1|Your tablet has more fingerprints than a detective movie.
+kt|1|You ask the voice assistant to tell a joke, then tell it a better one.
+kt|2|You took forty selfies and thirty-nine of them are your thumb being very brave.
+kt|3|You changed the tablet's language by accident and now the whole family is learning Finnish.
+tn|1|Your screen has so many notifications it looks like a tiny parade.
+tn|2|You typed for five minutes, deleted it all and sent "k."
+tn|2|You dropped your phone, caught it with your foot and looked around for a trophy.
+tn|3|You have seven group chats with the same five people. One of them exists only to plan the others.
+ny|1|Your browser tabs are forming their own government.
+ny|2|You said you'd watch one short video. The seasons have changed.
+y|2|Your phone reported your screen time and then asked if you were sitting down.
+y|3|You have 63 tabs open, and somewhere in there, one of them is playing music. You'll never find it. It lives there now.
+a|1|Your password hint is "you know the one." You do not know the one.
+a|2|You hit "remind me later" so often the update has started sending birthday cards.
+a|2|You reply-all like you're hosting a radio show.
+a|3|You own a box of forty mystery cables, and the day you throw it out is the day you'll need every one.
+s|1|You text one letter at a time, like you're defusing a birthday cake.
+s|1|You sign every text message like it's going by ship.
+s|2|You answer video calls with a wonderful view of your ceiling fan.
+s|2|You print the email, file the email, then phone to say you got the email.
+s|3|You found the one emoji you like and now every message, happy or serious, arrives with a small dancing lobster.
+`),
+sports: lines(`
+*|1|You cheer so loudly the ball gets stage fright.
+*|1|Your warm-up lasts longer than the game.
+*|1|You catch like the ball is a surprise visitor.
+*|2|You kicked the ball so far off course it's sending postcards.
+*|2|Your team position is "near the snacks."
+*|2|You bowl gutter balls with such style the pins applaud.
+*|3|You called "I got it, I got it" with total confidence. The grass got it.
+*|3|You took a victory lap, waved to the crowd and signed an autograph. It was mini golf. It was hole two.
+kt|1|You play soccer facing the clouds, in case one scores.
+kt|1|You stopped mid-race to say hi to a dog. Honestly, correct choice.
+kt|2|Your shoelaces come untied so often they must be coaching the other team.
+kt|3|You scored an amazing goal, did a cartwheel and hugged everyone, including the goalie, two parents and a cone.
+tn|1|Your water bottle flips have better stats than you do.
+tn|2|You shout "three points!" at the recycling bin, and the recycling bin has a perfect defensive record.
+tn|3|You asked the coach to put you in. The coach asked which sport. It was a fair question.
+y|1|You bought the running shoes. The shoes are waiting by the door like a golden retriever.
+y|2|Your gym membership and you are in a long-distance relationship.
+y|2|You did one yoga class and now stretch loudly so people will ask.
+y|3|Your fitness app sent a push notification that just said "hey stranger" and a photo of the two of you from January.
+a|1|You coach the whole game from the couch, and the TV still won't listen.
+a|2|You joined the office softball league and brought your own dugout speech.
+a|2|You track your golf score the way a poet tracks taxes.
+a|3|You announced a "light jog," stretched for twenty minutes, got the perfect playlist going and reached the mailbox a champion.
+s|1|Your golf ball knows the pond so well they have dinner together.
+s|2|You call the line at pickleball like you're on the supreme court of pickleball.
+s|3|You said you'd "go easy" at pickleball, then beat three people half your age and asked if anyone wanted a mint.
+`),
+dancing: lines(`
+*|1|Your dance moves look like Wi-Fi trying to reconnect.
+*|1|You clap on every beat except the ones in the song.
+*|1|Your signature move is almost knocking over a lamp.
+*|1|You dance like the floor just told you a secret.
+*|2|Your moonwalk is just regular walking with a brave face.
+*|2|The music stopped a minute ago and your elbows haven't heard.
+*|2|You know one dance move, and you've named it six different things.
+*|3|You did a spin so ambitious that you finished it in a different room, facing a coat rack, still smiling.
+*|3|The DJ saw your robot dance and asked if there was an off switch or just a sunset.
+*|3|You started a conga line of one person and led it with total dignity.
+kt|1|You wiggle so hard your socks change feet.
+kt|1|Your freeze dance has a lot of dance and only a little freeze.
+kt|2|You dance like a squirrel who found a disco ball.
+kt|3|You bowed after your living room dance show, did an encore, bowed again and then sold tickets to the cat.
+tn|2|You practiced that trend for an hour and the ceiling fan got more of it on video than you did.
+tn|3|You learned the whole routine, hit record, and your little cousin walked through the frame and did it better holding a waffle.
+ny|2|You only dance in the kitchen, and the kitchen has asked for a cover charge.
+y|3|You said "I don't really dance," then one song came on and four people had to move a table.
+a|1|You have been doing the same two-step since your school disco, and it still has no second step.
+a|2|Your wedding dance strategy is "point at people until the song ends."
+a|3|You hit the dance floor, pointed at the ceiling, pointed at the floor and then had to sit down and discuss it with a chair.
+s|1|You know dances with actual names, and you will not let us forget it.
+s|2|You foxtrot through the grocery store like the melons are watching.
+s|3|You showed them how it's really done, ended with a dip, and three teenagers quietly put their phones away out of respect.
+`),
+sleeping: lines(`
+*|1|Your alarm clock is basically a decorative accessory.
+*|1|Your blanket has seen you more than your friends have.
+*|1|You sleep like a starfish who just won a bigger bed.
+*|2|Your snooze button has asked for a day off and a hand massage.
+*|2|Your pillow has a deeper dent than some canyons.
+*|2|You said "just resting my eyes" and your eyes booked the whole weekend.
+*|3|You woke up from a nap with no idea what day it was, who won, or why you were holding a spoon.
+*|3|You talk in your sleep, and frankly, that version of you has better stories.
+kt|1|Your stuffed animals hold meetings about who gets the edge of the bed.
+kt|1|You need one glass of water, two hugs and eleven more questions before bed.
+kt|2|You are never tired. You are just lying on the stairs with your eyes closed for fun.
+kt|3|Bedtime was at eight. Since then you've had a snack, a big question about whales and a costume change.
+tn|1|Your weekend morning starts at lunch.
+tn|2|You set nine alarms. They wake up everyone in the house except you.
+n|3|You slept through breakfast, lunch and a small earthquake drill, then asked why nobody saved you a pancake.
+y|1|You say "early night tonight" the way pirates say "one last treasure."
+y|2|Your sleep schedule looks like it was drawn by a cat on a keyboard.
+y|3|You were exhausted all day, got into bed at ten, and at 2 a.m. you were an expert on lighthouse history.
+a|1|You fall asleep eight minutes into every movie and still have notes on the ending.
+a|2|You bought a pillow for your pillow, and now they both have opinions.
+a|3|You told everyone you were "wide awake," then snored so confidently that the movie paused itself.
+s|1|Your favorite chair deserves a lifetime achievement award.
+s|2|You were not asleep. You were "listening with your eyes closed" for two hours.
+s|2|You get up so early the rooster checks with you first.
+s|3|You nap in that chair with the newspaper on your chest, and if anyone touches the remote you wake up like a security system.
+`),
+family: lines(`
+*|1|You say "I'm on my way" while standing in a towel.
+*|1|You are always first in line for dessert and last in line for dishes.
+*|1|Your spot on the couch has your name on it, and also some crumbs.
+*|2|You lost the remote while holding the remote.
+*|2|Family photos take an hour because you blink like you're sending a code.
+*|2|You left the lights on in every room, like you're guiding ships home.
+*|3|Family board game night has three rules now, and all three are because of you.
+*|3|You told one story at dinner, and it had a prologue, two side quests and a cliffhanger about parking.
+kt|1|You hide behind the curtain with both feet sticking out. World's most polite hide-and-seek player.
+kt|1|You asked "are we there yet" before the car had wheels moving.
+kt|2|You cleaned your room by moving it under your bed.
+kt|2|You wrapped a present with so much tape it now counts as armor.
+kt|3|You negotiated bedtime so well that somebody's grown-up now goes to bed at eight and you're picking the movie.
+tn|1|You answer "what do you want for dinner" with "food" and think you've helped.
+tn|2|You come out of your room so rarely that the dog asks for ID.
+n|3|You said you'd do it "in a minute." Historians believe that minute began last August.
+y|1|You call home to say hello and end the call with a casserole recipe and a favor.
+y|2|You visited for the weekend and left with groceries, clean laundry and the good towels.
+y|3|You are a fully independent adult who just phoned home to ask how long an egg takes. Again. It was the same egg.
+a|1|You say "we're leaving" and then stand at the door talking for forty-five minutes.
+a|2|You touch the thermostat and three people appear out of nowhere.
+a|2|You yell every name in the house, including the pet's, before you get to the right one.
+a|3|You packed the car trunk like a puzzle champion, stepped back to admire it, and found the cooler sitting on the lawn.
+s|1|You spoil the grandkids, then hand them back like a library book full of sugar.
+s|2|You have one photo of everyone, and the star of it is your thumb.
+s|2|You tell the same fishing story every year, and every year the fish gets a promotion.
+s|3|You said "I don't want any fuss for my birthday" and then asked, very casually, what time the fuss would start.
+`),
+work: lines(`
+*|1|You make a to-do list and put "make a list" on it so you can win early.
+*|1|Your desk is one sticky note away from being a sticky note.
+*|1|You take a break to plan your next break.
+*|2|You organized your pencils for an hour and called it a big day at the office.
+*|2|Your imaginary assistant just requested a vacation.
+*|2|You carry one piece of paper around very quickly, and everybody assumes it's important.
+*|3|You held a meeting with yourself, showed up late and still blamed traffic.
+*|3|You said "I'll handle it" and then handled a sandwich, a chair and a really good stretch.
+kt|1|You run a lemonade stand and you're also its best customer.
+kt|1|Your chores take two minutes, and your complaining takes a lunch break.
+kt|2|You helped wash the car, and now the driveway, the dog and Grandpa are also very clean.
+kt|3|You swept the leaves into one perfect pile, admired it like a proud boss and then jumped in it. Project cancelled.
+tn|2|You did one chore and stood next to it like it was a new museum wing.
+n|1|You started a dog-walking business, and the dogs are clearly in charge.
+n|2|Your first job taught you how to look busy near a mop.
+n|3|You asked for a raise in your allowance with slides, a pie chart and a guest speaker. The guest speaker was the hamster.
+y|1|Your camera is off because "the connection is bad." The connection is a hoodie.
+y|2|You wrote "just circling back" and circled so far you're now in a different time zone.
+y|2|Your résumé says "detail-oriented" in two different fonts.
+y|3|You unmuted to say something brilliant, and what the whole company heard was you telling a cat it's a very good manager.
+a|1|You say "quick question" and people start packing a lunch.
+a|2|Your calendar has so many meetings that your lunch had to send an invite.
+a|2|Your coffee mug says "World's Okayest Boss," and the mug was being generous.
+a|3|You booked a meeting to prepare for the meeting about having fewer meetings. It ran long. There is a follow-up.
+s|1|You retired and somehow got busier. Your calendar needs its own receptionist.
+s|2|You say you're retired, but you still supervise every construction site you walk past.
+s|3|You went into the hardware store for one screw and came out two hours later with a second career.
+`),
+silly: lines(`
+*|1|Your socks are playing hide-and-seek and winning.
+*|1|You push doors that say pull, and the doors have started a scrapbook.
+*|1|Your umbrella turns inside out just to feel something new.
+*|1|You wave at people who were waving at someone else, and you commit to it.
+*|2|A pigeon looked at you today and thought, "finally, one of us."
+*|2|Your shopping cart picks its own direction, and you just go along to be polite.
+*|2|You walk into a room, forget why, and leave with a banana.
+*|2|If you were a superhero, your power would be finding the squeaky floorboard.
+*|3|You tripped on nothing, looked back at the nothing and gave it a stern warning.
+*|3|A goose challenged you to a staring contest, and now the goose has your sandwich, your hat and your parking spot.
+*|3|You tried to act natural, and a nearby tree said, "I'd dial it back a little."
+kt|1|You put your shoes on the wrong feet and walked off like a very confident duck.
+kt|2|Your bubble bath has so many bubbles that the rubber duck had to call for directions.
+kt|3|You built a blanket fort so big that it now has a mayor, a post office and strict rules about dads.
+tn|2|You laughed at your own joke before you told it, and that was the best part.
+n|3|You practiced saying "hey" all morning, then said "hoy." You are a sailor now. There is no going back.
+y|2|You have a chair that is only for clothes, and it's better dressed than most people.
+y|3|You assembled the furniture, had six screws left over and called it "a more minimalist chair."
+a|2|You make a noise when you sit down, a different noise when you stand up, and together they're nearly a song.
+a|3|You said "you too" when the waiter said to enjoy your meal, and you've been thinking about moving cities ever since.
+s|2|You fold a map so well that the map feels appreciated.
+s|3|You keep every rubber band, jar and twist tie, and the day the world runs out, you'll be president.
+`)
+};
+
+/* Things (singular nouns that follow "Your ...") and habits (follow "You ...") feed the templates below. */
+const KIT = {
+gaming: { things: parts(`
+*|controller
+*|high score
+*|game character
+*|pause button
+kt|racing kart
+kt|block castle
+tn|headset
+tn|loot collection
+ny|gaming chair
+y|game backlog
+as|puzzle app
+s|deck of cards`), habits: parts(`
+*|celebrate a win
+*|steer a racing kart
+*|hide in a hiding game
+kt|build a block tower
+tn|explain why it was lag
+nya|defend the base
+y|pick a character outfit
+as|solve a puzzle
+s|shuffle a deck of cards`) },
+food: { things: parts(`
+*|sandwich
+*|snack drawer
+*|toaster
+*|water bottle
+kt|lunchbox
+kt|peanut butter spoon
+tn|bowl of midnight cereal
+y|one good frying pan
+ya|air fryer
+a|grill
+a|leftovers shelf
+s|cookie tin
+s|soup pot`), habits: parts(`
+*|make a sandwich
+*|eat spaghetti
+*|carry a full bowl of soup
+*|butter toast
+kt|open a juice pouch
+tn|make instant noodles
+y|follow a recipe
+a|guard the barbecue
+s|slice a birthday cake`) },
+school: { things: parts(`
+*|backpack
+*|pencil case
+*|notebook
+kt|glue stick
+kt|lunch tray
+tn|locker
+tn|homework folder
+n|calculator
+y|laptop charger
+y|study playlist
+a|permission slip pile
+s|reading lamp
+s|library card`), habits: parts(`
+*|sharpen a pencil
+*|open a new notebook
+kt|line up for recess
+kt|use a glue stick
+tn|open your locker
+n|present a group project
+y|take notes
+a|help with a science project
+s|browse a bookshop`) },
+tech: { things: parts(`
+*|phone charger
+*|password
+*|smart speaker
+*|robot vacuum
+kt|tablet
+tn|group chat
+ny|browser history of cat facts
+ny|camera roll
+a|inbox
+a|printer
+as|TV remote
+s|answering machine`), habits: parts(`
+*|take a selfie
+*|untangle a charging cable
+*|talk to a robot vacuum
+kt|tap a screen
+tn|reply to a group chat
+ny|scroll
+a|fight with the printer
+as|answer a video call
+s|send a text message`) },
+sports: { things: parts(`
+*|water bottle
+*|left sneaker
+*|victory dance
+*|sports bag
+kt|kickball
+tn|soccer ball
+y|yoga mat
+y|gym membership
+a|golf swing
+a|weekend warm-up
+s|pickleball paddle
+s|walking stick collection`), habits: parts(`
+*|chase a ball
+*|do a warm-up
+*|throw a frisbee
+kt|jump rope
+kt|play tag
+tn|dribble a ball
+y|leave the gym
+a|swing a golf club
+s|play pickleball`) },
+dancing: { things: parts(`
+*|signature move
+*|robot dance
+*|moonwalk
+*|dance playlist
+kt|twirl
+tn|dance challenge video
+y|kitchen disco
+a|wedding dance
+s|cha-cha`), habits: parts(`
+*|do the robot
+*|spin
+*|dance in the kitchen
+*|join a conga line
+kt|play freeze dance
+tn|learn a dance trend
+a|hit the dance floor at weddings
+s|waltz`) },
+sleeping: { things: parts(`
+*|alarm clock
+*|pillow
+*|blanket
+*|snooze button
+kt|teddy bear
+kt|night-light
+tn|pajama collection
+y|sleep schedule
+a|Sunday nap
+s|favorite armchair`), habits: parts(`
+*|get out of bed
+*|steal the blanket
+*|yawn
+*|make the bed
+kt|put on pajamas
+tn|ignore an alarm
+y|plan an early night
+a|fall asleep during movies
+s|nap in an armchair`) },
+family: { things: parts(`
+*|spot on the couch
+*|laundry basket
+*|board game face
+*|turn to do the dishes
+kt|blanket fort
+kt|toy box
+tn|bedroom door
+y|weekend visit
+a|packed car trunk
+a|thermostat finger
+s|photo album
+s|candy dish`), habits: parts(`
+*|load the dishwasher
+*|play board games
+*|pose for a family photo
+*|tell a story at dinner
+kt|clean your room
+kt|wrap a present
+tn|walk out of your room
+y|pack for a weekend at home
+a|load the car
+s|tell a fishing story`) },
+work: { things: parts(`
+*|to-do list
+*|desk
+*|imaginary assistant
+*|sticky note collection
+kt|lemonade stand
+kt|chore chart
+tn|dog-walking business
+y|work playlist
+ya|out-of-office message
+a|coffee mug
+a|office chair
+s|toolbox
+s|retirement hobby`), habits: parts(`
+*|sweep a floor
+*|write a to-do list
+*|look busy
+kt|run a lemonade stand
+kt|do chores
+tn|mow a lawn
+y|join a video meeting
+a|run a meeting
+a|staple paper
+s|supervise a barbecue`) },
+silly: { things: parts(`
+*|left sock
+*|umbrella
+*|rubber duck
+*|houseplant
+*|shopping cart
+*|sneeze
+kt|bubble bath
+kt|pet rock
+n|awkward wave
+y|chair covered in clothes
+a|junk drawer
+s|garden gnome`), habits: parts(`
+*|open a bag of chips
+*|walk through an automatic door
+*|wave at strangers
+*|put on a sweater
+*|carry an umbrella
+kt|blow bubbles
+tn|laugh at your own jokes
+y|assemble furniture
+a|parallel park
+s|fold a map`) }
+};
+
+/* Banks shared by every category. */
+const BANK = {
+sim1: parts(`
+*|a penguin on a freshly waxed floor
+*|a giraffe trying on roller skates
+*|a duckling late for a meeting
+*|a sock enjoying the tumble dryer
+*|a puppy meeting its first escalator
+*|a flamingo in flip-flops
+*|a balloon with weekend plans
+*|a hamster directing traffic
+*|a baby goat on a trampoline
+*|a snail with somewhere to be
+*|a jellyfish wearing a backpack
+*|a kitten versus a curtain`),
+sim2: parts(`
+*|a shopping cart with one rebellious wheel
+*|a raccoon who only read half the instructions
+*|a robot that discovered jazz four minutes ago
+*|an octopus trying to find the right mitten
+*|a pirate following directions from a parrot
+*|a wizard who left the good wand at home
+*|a moose in a revolving door
+*|three squirrels sharing one trench coat
+*|an owl doing a day shift
+*|a snowman planning a beach holiday
+*|a llama with a very important appointment
+*|a folding chair with trust issues
+nyas|a GPS that has started making guesses
+nyas|a documentary with no narrator
+yas|a substitute magician at a tax seminar`),
+who: parts(`
+*|a penguin in sunglasses
+*|a goose with a clipboard
+*|a rooster hosting a talk show
+*|a wizard on a scooter
+*|a pirate on opening night
+*|a cat who owns the building
+*|a raccoon with a business card
+*|a parrot with a microphone
+*|a peacock at a job fair
+*|an astronaut on parade day
+*|a llama in a tuxedo
+yas|a weather presenter on a sunny day`),
+who2: parts(`
+*|a picnic on a roller coaster
+*|a balloon in a wind tunnel
+*|a map drawn by a squirrel
+*|a paper airplane in a car wash
+*|a goldfish running a train station
+*|a marshmallow at a bonfire
+*|a kite with stage fright
+*|a jigsaw with four corners missing
+*|two frogs steering a canoe
+*|a snowball in a sauna
+*|a chocolate teapot
+yas|a flat-pack wardrobe with no manual`),
+did1: parts(`
+*|asked for a snack break
+*|waved at me and pointed to the exit
+*|drew a picture of itself on a beach
+*|joined a book club to relax
+*|learned to whistle so somebody would notice it
+*|asked if tomorrow could be a pajama day
+*|made friends with a doorknob for company
+*|started a diary, and you're in every chapter
+*|sent itself a get-well-soon card, just to feel fancy
+*|asked for a hug and a sandwich`),
+did2: parts(`
+*|requested a vacation and a new nickname
+*|packed a tiny suitcase and left a note
+*|hired a goose as its manager
+*|started a support group with your left shoe
+*|asked for a stunt double
+*|applied to be somebody's paperweight
+*|changed its story for the third time
+*|ran for mayor on a platform of "please, some peace"
+*|put up a sign that says "back in five years"
+*|sold the movie rights to your last Tuesday
+nyas|updated its résumé and listed me as a reference
+yas|asked human resources how vacation days work`),
+award: parts(`
+*|a medal, a parade and a long lie-down
+*|its own holiday with a very confusing mascot
+*|a statue in the park, preferably pointing away from you
+*|a lifetime achievement award for patience
+*|a thank-you card signed by the entire zoo
+*|a theme song played entirely on kazoo
+*|a golden trophy that says "You Tried To Help"
+*|a tiny crown and a much quieter owner`),
+result: parts(`
+*|renamed it a weather event
+*|immediately asked for a snack and a sit-down
+*|now the scientists have their own scientists
+*|published a report that is just the word "wow"
+*|had to invent a new kind of graph
+*|their graph turned into a drawing of a confused owl
+*|the lab hamster asked to be moved
+*|gave the whole thing back with a polite note
+*|agreed it should only be done near cushions`),
+ruling: parts(`
+*|officially reclassified as interpretive art
+*|banned in three bouncy castles
+*|added to the Museum of Interesting Choices
+*|turned into a ride at a very small theme park
+*|approved by one goose and nobody else
+*|chosen as the plot of a silent movie
+*|called "brave" by a bus driver who has seen everything
+*|translated into forty languages, and it makes sense in none of them
+*|filed under "mysteries of the deep"`),
+news: parts(`
+*|escaped, bought a hat and is living under the name Gerald
+*|been spotted at the airport with a neck pillow and big plans
+*|formed a band, and every song is about you
+*|won an argument with you, and the judge was a duck
+*|been offered a book deal and has already written nine chapters on last week
+*|asked a passing pigeon for legal advice, and the pigeon took the case
+*|started its own podcast, and episode one is just a long sigh
+*|declared independence and designed a surprisingly good flag
+*|gone undercover as a lamp to get some rest`),
+review: parts(`
+*|Three stars. Great snacks. Chaotic leadership.
+*|I came for the adventure. I stayed because I have no legs.
+*|Would recommend to fans of noise.
+*|Nobody told me there would be this much improvising.
+*|Lovely person. I need a nap and a new address.
+*|Five stars, but only because they were watching me type.
+*|It's like living in a cartoon with no theme music.`),
+top: parts(`
+*|A nearby pigeon took notes.
+*|Somewhere, a trombone went "wah-wah."
+*|Experts are calling it "a choice."
+*|Even the crickets stood up and clapped.
+*|A documentary crew is on the way, and they brought a trampoline.
+*|There will be a commemorative plate.
+*|The narrator has asked for a moment.
+*|Please hold your applause until the llama sits down.
+*|A tiny violin has been called in from vacation.
+*|The sequel is somehow even louder.
+*|Three ducks witnessed it, and they've all agreed to be interviewed.
+*|It now has its own gift shop.
+nyas|The group chat has been informed.
+yas|The committee will reconvene after lunch.`)
+};
+
+/* Templates by level. {thing} {habit} come from the category; the rest from BANK. */
+const TEMPLATES = [
+[1, 'You {habit} like {sim1}.'],
+[1, 'Your {thing} just {did1}.'],
+[1, 'I asked your {thing} about you, and it {did1}.'],
+[2, 'You {habit} like {sim2}.'],
+[2, 'Your {thing} just {did2}.'],
+[2, 'Your {thing} deserves {award}.'],
+[2, 'Scientists studied how you {habit}, and {result}.'],
+[2, 'The way you {habit} has been {ruling}.'],
+[3, 'You {habit} with the confidence of {who} and the game plan of {who2}.'],
+[3, 'Breaking news: your {thing} has {news}.'],
+[3, 'Your {thing} left you a review: "{review}"'],
+[3, 'You {habit} like {sim2}. {top}'],
+[3, 'The way you {habit} has been {ruling}. {top}'],
+[3, 'Your {thing} just {did2}. {top}']
+].map(([lv, text], id) => ({ lv, text, id: 't' + id }));
+
+return { ONE, KIT, BANK, TEMPLATES };
+})();
+
+</script>
+<script>
+/* ROAST FACTORY engine. Local by default; an AI backend can be plugged in with RoastEngine.useProvider(). */
+window.RoastEngine = (() => {
+const { ONE, KIT, BANK, TEMPLATES } = window.JOKES;
+const AGES = [
+  { id: 'k', label: '5–8', long: '5–8 years' }, { id: 't', label: '9–12', long: '9–12 years' },
+  { id: 'n', label: '13–17', long: '13–17 years' }, { id: 'y', label: '18–29', long: '18–29 years' },
+  { id: 'a', label: '30–59', long: '30–59 years' }, { id: 's', label: '60+', long: '60+ years' },
+  { id: '*', label: 'All ages', long: 'All ages, family friendly' }];
+const LEVELS = [
+  { id: 1, emoji: '😊', label: 'Mild', hint: 'Cute and playful' },
+  { id: 2, emoji: '🔥', label: 'Crispy', hint: 'Clever and funny' },
+  { id: 3, emoji: '🌶️', label: 'Extra Crispy', hint: 'Dramatic, still PG' }];
+const CATS = [['any', '🎲', 'Surprise Me'], ['gaming', '🎮', 'Gaming'], ['food', '🍕', 'Food'], ['school', '📚', 'School'],
+  ['tech', '📱', 'Technology'], ['sports', '🏀', 'Sports'], ['dancing', '💃', 'Dancing'], ['sleeping', '😴', 'Sleeping'],
+  ['family', '👨‍👩‍👧‍👦', 'Family'], ['work', '💼', 'Work'], ['silly', '🤪', 'Random Silliness']].map(([id, emoji, label]) => ({ id, emoji, label }));
+
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const fits = (item, age) => item.ages === '*' || (age !== '*' && item.ages.includes(age));
+
+/* ---------- PG filter: checks nicknames, and anything an outside provider returns.
+   The word list is letter-shifted so nobody reading the source has to see it. ---------- */
+const unshift = s => s.replace(/[a-z]/g, c => String.fromCharCode((c.charCodeAt(0) - 84) % 26 + 97));
+const ANYWHERE = unshift('shpx fuvg ovgpu phag avttre snttbg juber chffl onfgneq nffubyr qvpxurnq erg'+'neq').split(' ');
+const WHOLE = unshift('nff qnza uryy penc cvff qvpx pbpx frk frkl cbea fyhg gvg gvgf obbo obbof crrq cravf intvan qvyqb anmv xvyy fghcvq vqvbg zbeba htyl sng qhzo ybfre jbeguyrff').split(' ');
+const flat = s => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[@4]/g, 'a').replace(/3/g, 'e').replace(/[1!|]/g, 'i').replace(/0/g, 'o').replace(/[$5]/g, 's').replace(/7/g, 't');
+function isClean(s) {
+  const f = flat(String(s)), joined = f.replace(/[^a-z]/g, ''), words = f.split(/[^a-z]+/);
+  /* The joined check catches spaced-out letters; it runs only on short strings like nicknames, where false hits are rare. */
+  if (words.some(w => WHOLE.includes(w) || ANYWHERE.some(b => w.includes(b)))) return false;
+  return !(s.length <= 24 && (ANYWHERE.some(b => joined.includes(b)) || WHOLE.includes(joined)));
+}
+
+/* ---------- Local generator ---------- */
+const recent = { texts: [], shapes: [], words: [] };
+const remember = (list, v, max) => { list.push(v); while (list.length > max) list.shift(); };
+
+function fill(tpl, cat, age) {
+  const used = [];
+  const text = tpl.text.replace(/\{(\w+)\}/g, (_, k) => {
+    const all = (k === 'thing' ? KIT[cat].things : k === 'habit' ? KIT[cat].habits : BANK[k]).filter(x => fits(x, age));
+    const fresh = all.filter(x => !recent.words.includes(x.text));
+    /* Lean toward age-specific words so each age group sounds different. */
+    const own = fresh.filter(x => x.ages !== '*');
+    const v = pick(own.length && Math.random() < .5 ? own : fresh.length ? fresh : all).text;
+    used.push(v); return v;
+  });
+  return { text: text.replace(/"\./g, '."').replace(/([.!?])\."/g, '$1"'), used };
+}
+function candidate(cat, age, level) {
+  const singles = ONE[cat].filter(l => l.lv === level && fits(l, age) && !recent.texts.includes(l.text));
+  if (singles.length && Math.random() < .62) {
+    const own = singles.filter(l => l.ages !== '*');
+    return { text: pick(own.length && Math.random() < .65 ? own : singles).text, shape: 'one', used: [] };
+  }
+  const shapes = TEMPLATES.filter(t => t.lv === level);
+  const tpl = pick(shapes.filter(t => !recent.shapes.includes(t.id)).concat(shapes.slice(0, 1)));
+  return { ...fill(tpl, cat, age), shape: tpl.id };
+}
+function local({ category = 'any', age = '*', level = 2 } = {}) {
+  const cat = category === 'any' ? pick(CATS.slice(1)).id : category;
+  let c; for (let i = 0; i < 40; i++) { c = candidate(cat, age, level); if (!recent.texts.includes(c.text)) break; }
+  remember(recent.texts, c.text, 90);
+  if (c.shape !== 'one') remember(recent.shapes, c.shape, 2);
+  c.used.forEach(w => remember(recent.words, w, 14));
+  return { text: c.text, category: cat, age, level };
+}
+function address(text, name) {
+  const n = cleanName(name); if (!n) return text;
+  return /^Your? /.test(text) ? `${n}, y${text.slice(1)}` : `${n}! ${text}`;
+}
+const cleanName = n => { const s = String(n || '').replace(/[<>{}]/g, '').replace(/\s+/g, ' ').trim().slice(0, 20); return s && isClean(s) ? s : ''; };
+
+/* ---------- Provider hook ----------
+   To add AI later: run your own server route that holds the API key, then register a function that calls it:
+
+     RoastEngine.useProvider(async ({ category, age, level }) => {
+       const r = await fetch('/api/roast', { method: 'POST', body: JSON.stringify({ category, age, level }) });
+       return (await r.json()).text;        // one plain-text roast, without the player's name
+     });
+
+   Never put an API key in this file. The nickname is never passed to a provider.
+   If the provider fails, is slow, or returns something that isn't PG, the local library answers instead. */
+let provider = null;
+async function generate(opts) {
+  let r = null;
+  if (provider) try {
+    const text = await Promise.race([provider({ category: opts.category, age: opts.age, level: opts.level }), new Promise((_, no) => setTimeout(no, 6000))]);
+    if (typeof text === 'string' && text.length > 8 && text.length < 260 && isClean(text)) r = { text: text.trim(), category: opts.category, age: opts.age, level: opts.level };
+  } catch (e) { /* fall through to the local library */ }
+  return finish(r || local(opts), opts.name);
+}
+let n = 0;
+const finish = (r, name) => ({ ...r, text: address(r.text, name), id: Date.now().toString(36) + (n++).toString(36), at: Date.now() });
+
+/* Same roast for everyone on the same calendar day. */
+function daily(d = new Date()) {
+  const pool = Object.entries(ONE).flatMap(([cat, l]) => l.filter(x => x.ages === '*').map(x => ({ cat, ...x })));
+  const day = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
+  const j = pool[(day * 37) % pool.length];
+  return { id: 'daily' + day, text: j.text, category: j.cat, age: '*', level: j.lv, at: +d };
+}
+function count() {
+  let total = 0;
+  for (const cat in ONE) {
+    total += ONE[cat].length;
+    for (const t of TEMPLATES) {
+      let c = 1; t.text.replace(/\{(\w+)\}/g, (_, k) => { c *= (k === 'thing' ? KIT[cat].things : k === 'habit' ? KIT[cat].habits : BANK[k]).length; });
+      total += c;
+    }
+  }
+  return total;
+}
+return { AGES, LEVELS, CATS, generate, local, daily, count, isClean, cleanName, useProvider: f => { provider = f; }, seed: t => { recent.texts = t.slice(0, 60).reverse(); } };
+})();
+
+</script>
+<script>if (!window.React || !window.ReactDOM) document.getElementById('boot').textContent = 'The grill did not light. Check your connection and reload.';</script>
+<script>
+const { useState, useEffect, useRef, useContext, createContext, useCallback, useMemo } = React;
+const E = window.RoastEngine;
+const tryDo = (f, d) => {
+  try {
+    return f();
+  } catch (e) {
+    return d;
+  }
+};
+const rnd = (a, b) => a + Math.random() * (b - a);
+const pick = (a) => a[Math.floor(Math.random() * a.length)];
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const catOf = (id) => E.CATS.find((c) => c.id === id) || E.CATS[0];
+const levelOf = (id) => E.LEVELS[id - 1] || E.LEVELS[1];
+const ageOf = (id) => E.AGES.find((a) => a.id === id) || E.AGES[6];
+const KEY = "roastfactory.v1";
+const wantsCalm = tryDo(() => matchMedia("(prefers-reduced-motion: reduce)").matches, false);
+const DEFAULTS = {
+  name: "",
+  age: "*",
+  level: 2,
+  cat: "any",
+  favs: [],
+  history: [],
+  count: 0,
+  sound: true,
+  motion: !wantsCalm,
+  lite: false,
+  skin: "inferno",
+  voice: "announcer",
+  speed: 1,
+  pitch: 1,
+  badges: [],
+  stats: { battles: 0, rounds: 0, cards: 0, spoken: 0, cats: [], hot: 0 },
+  met: false
+};
+const load = () => {
+  const d = tryDo(() => JSON.parse(localStorage.getItem(KEY)), null) || {};
+  return { ...DEFAULTS, ...d, stats: { ...DEFAULTS.stats, ...d.stats } };
+};
+let LIVE = {};
+function useLive(key, init) {
+  const [v, set] = useState(() => key in LIVE ? LIVE[key] : typeof init === "function" ? init() : init);
+  const put = useCallback((n) => set((o) => {
+    const x = typeof n === "function" ? n(o) : n;
+    LIVE[key] = x;
+    return x;
+  }), [key]);
+  useEffect(() => {
+    LIVE[key] = v;
+  }, [v]);
+  return [v, put];
+}
+const SKINS = [
+  { id: "inferno", name: "Inferno", c: ["#ffd23f", "#ff8a1f", "#f0391b"] },
+  { id: "blue", name: "Blue flame", c: ["#a6f4ff", "#38b6ff", "#3a55f5"], badge: "ten" },
+  { id: "gold", name: "Golden grill", c: ["#fff1b0", "#f2bd3c", "#b9770e"], badge: "collector" },
+  { id: "candy", name: "Cotton candy", c: ["#ffd9ec", "#ff86c0", "#d93a9c"], badge: "battle" },
+  { id: "galaxy", name: "Galaxy", c: ["#ffc9f4", "#c07bff", "#6a35e0"], badge: "party" },
+  { id: "slime", name: "Slime", c: ["#eaff70", "#8fe33a", "#1f9d55"], badge: "fifty" }
+];
+const BADGES = [
+  { id: "first", icon: "Flame", name: "First spark", how: "Generate 1 roast", at: (s) => [s.count, 1] },
+  { id: "ten", icon: "Zap", name: "Warming up", how: "Generate 10 roasts", at: (s) => [s.count, 10] },
+  { id: "fifty", icon: "Trophy", name: "Grill master", how: "Generate 50 roasts", at: (s) => [s.count, 50] },
+  { id: "hot", icon: "Star", name: "Pepper person", how: "Generate 5 Extra Crispy roasts", at: (s) => [s.stats.hot, 5] },
+  { id: "explorer", icon: "Dices", name: "Full menu", how: "Get a roast from all 10 topics", at: (s) => [s.stats.cats.length, 10] },
+  { id: "collector", icon: "Heart", name: "Joke collector", how: "Save 5 favorites", at: (s) => [s.favs.length, 5] },
+  { id: "battle", icon: "Swords", name: "Good sport", how: "Finish a roast battle", at: (s) => [s.stats.battles, 1] },
+  { id: "party", icon: "PartyPopper", name: "Life of the party", how: "Play 5 party rounds", at: (s) => [s.stats.rounds, 5] },
+  { id: "cards", icon: "Image", name: "Going viral", how: "Make 3 roast cards", at: (s) => [s.stats.cards, 3] },
+  { id: "voice", icon: "Mic", name: "Voice actor", how: "Hear 3 roasts aloud", at: (s) => [s.stats.spoken, 3] }
+];
+let AC = null, soundOn = true;
+const audio = () => {
+  if (!soundOn) return null;
+  return tryDo(() => {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    if (AC.state === "suspended") AC.resume();
+    return AC;
+  }, null);
+};
+function tone(f, at = 0, len = 0.12, type = "triangle", vol = 0.16, to) {
+  const c = audio();
+  if (!c) return;
+  const t = c.currentTime + at, o = c.createOscillator(), g = c.createGain();
+  o.type = type;
+  o.frequency.setValueAtTime(f, t);
+  if (to) o.frequency.exponentialRampToValueAtTime(to, t + len);
+  g.gain.setValueAtTime(vol, t);
+  g.gain.exponentialRampToValueAtTime(1e-3, t + len);
+  o.connect(g).connect(c.destination);
+  o.start(t);
+  o.stop(t + len);
+}
+function hiss(len = 0.6, vol = 0.1, freq = 3500) {
+  const c = audio();
+  if (!c) return;
+  const b = c.createBuffer(1, c.sampleRate * len, c.sampleRate), d = b.getChannelData(0);
+  for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (Math.random() < 0.3 ? 1 : 0.3);
+  const s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
+  s.buffer = b;
+  f.type = "bandpass";
+  f.frequency.value = freq;
+  g.gain.setValueAtTime(vol, c.currentTime);
+  g.gain.exponentialRampToValueAtTime(1e-3, c.currentTime + len);
+  s.connect(f).connect(g).connect(c.destination);
+  s.start();
+}
+const SFX = {
+  tap: () => tone(420, 0, 0.06, "square", 0.04),
+  sizzle: () => hiss(0.9, 0.3),
+  ding: () => {
+    tone(880, 0, 0.16);
+    tone(1320, 0.09, 0.3);
+  },
+  drum: () => {
+    tone(160, 0, 0.1, "sine", 0.4, 60);
+    tone(160, 0.16, 0.1, "sine", 0.4, 60);
+    hiss(0.3, 0.2, 7e3);
+  },
+  tick: () => tone(1100, 0, 0.03, "square", 0.05),
+  boing: () => tone(180, 0, 0.35, "sine", 0.3, 720),
+  womp: () => [330, 294, 262].forEach((f, i) => tone(f, i * 0.2, 0.28, "sawtooth", 0.06)),
+  win: () => [523, 659, 784, 1047, 784, 1047].forEach((f, i) => tone(f, i * 0.12, 0.26, "square", 0.07))
+};
+const VOICES = [
+  { id: "robot", emoji: "🤖", name: "Robot", rate: 0.9, pitch: 0.1, c: { voice: "glassy", rate: 0.9 }, say: (t) => "Beep. Boop. " + t.replace(/,/g, ".") + " End of roast." },
+  { id: "announcer", emoji: "🎙️", name: "Dramatic announcer", rate: 0.9, pitch: 0.6, c: { voice: "rounded", rate: 0.9 }, say: (t) => "Ladies and gentlemen! " + t },
+  { id: "cartoon", emoji: "🐭", name: "Funny cartoon", rate: 1.15, pitch: 2, c: { voice: "airy", rate: 1.2 }, say: (t) => t },
+  { id: "slow", emoji: "🐢", name: "Slow and dramatic", rate: 0.6, pitch: 0.7, c: { voice: "buttery", rate: 0.7 }, say: (t) => t.replace(/([,.]) /g, "$1.. ") },
+  { id: "fast", emoji: "⚡", name: "Fast and energetic", rate: 1.5, pitch: 1.25, c: { voice: "airy", rate: 1.5 }, say: (t) => t }
+];
+let claudeVoice = null, speechRun = 0, browserMute = false;
+const synth = tryDo(() => window.speechSynthesis, null) || null;
+tryDo(() => window.claude.use("tts").then((t) => {
+  claudeVoice = t;
+}).catch(() => {
+}));
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+function stopSpeech() {
+  speechRun++;
+  tryDo(() => synth && synth.cancel());
+  tryDo(() => claudeVoice && claudeVoice.stop());
+}
+async function speak(text, s) {
+  stopSpeech();
+  const run = speechRun, v = VOICES.find((x) => x.id === s.voice) || VOICES[1], line = v.say(text.replace(/[“”"]/g, ""));
+  if (synth && !browserMute) {
+    const r = await new Promise((done) => {
+      const u = new SpeechSynthesisUtterance(line);
+      u.lang = "en-US";
+      u.rate = clamp(v.rate * s.speed, 0.3, 2.2);
+      u.pitch = clamp(v.pitch * s.pitch, 0, 2);
+      const en = (synth.getVoices() || []).filter((x) => /^en/i.test(x.lang));
+      if (en.length) u.voice = en.find((x) => x.default) || en[0];
+      let began = false;
+      const t = setTimeout(() => {
+        if (!began) {
+          tryDo(() => synth.cancel());
+          done("silent");
+        }
+      }, 2500);
+      u.onstart = () => {
+        began = true;
+        clearTimeout(t);
+      };
+      u.onend = () => {
+        clearTimeout(t);
+        done("ok");
+      };
+      u.onerror = () => {
+        clearTimeout(t);
+        done(began || run !== speechRun ? "ok" : "silent");
+      };
+      window.__utter = u;
+      tryDo(() => synth.speak(u), null);
+    });
+    if (run !== speechRun || r === "ok") return true;
+    browserMute = true;
+  }
+  if (claudeVoice) try {
+    await claudeVoice.speak(line, { voice: v.c.voice, rate: clamp(v.c.rate * s.speed, 0.7, 1.5), language: "en" });
+    return true;
+  } catch (e) {
+    return run !== speechRun || ["viewer_stopped", "stopped", "replaced"].includes(e && e.code);
+  }
+  return false;
+}
+async function copyText(t) {
+  try {
+    await navigator.clipboard.writeText(t);
+    return true;
+  } catch (e) {
+    const a = document.createElement("textarea");
+    a.value = t;
+    a.style.cssText = "position:fixed;opacity:0";
+    document.body.append(a);
+    a.select();
+    const ok = tryDo(() => document.execCommand("copy"), false);
+    a.remove();
+    return ok;
+  }
+}
+let downloads = null;
+tryDo(() => window.claude.use("downloads").then((d) => {
+  downloads = d;
+}).catch(() => {
+}));
+const captionOf = (r) => `${r.text}
+
+🔥 Roast Factory. Big laughs. Zero bad words.`;
+function confetti() {
+  if (document.documentElement.classList.contains("calm")) return;
+  const c = document.createElement("canvas");
+  c.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:90";
+  c.width = innerWidth;
+  c.height = innerHeight;
+  document.body.append(c);
+  const x = c.getContext("2d"), cs = getComputedStyle(document.documentElement), col = ["--f1", "--f2", "--f3"].map((v) => cs.getPropertyValue(v)).concat("#fff", "#a06bff");
+  const p = Array.from({ length: 130 }, (_, i) => ({ x: i % 2 ? 0 : c.width, y: c.height * 0.65, vx: (i % 2 ? 1 : -1) * rnd(2, 13), vy: rnd(-19, -7), r: rnd(0, 6), s: rnd(6, 12), c: pick(col) }));
+  let n = 0;
+  (function step() {
+    x.clearRect(0, 0, c.width, c.height);
+    for (const q of p) {
+      q.x += q.vx;
+      q.y += q.vy;
+      q.vy += 0.42;
+      q.vx *= 0.985;
+      q.r += 0.15;
+      x.save();
+      x.translate(q.x, q.y);
+      x.rotate(q.r);
+      x.fillStyle = q.c;
+      x.fillRect(-q.s / 2, -q.s / 4, q.s, q.s / 2 * Math.abs(Math.cos(q.r)) + 2);
+      x.restore();
+    }
+    if (++n < 170) requestAnimationFrame(step);
+    else c.remove();
+  })();
+}
+const App = createContext(null);
+const useApp = () => useContext(App);
+function Icon({ n, size = 20, className = "", fill = "none" }) {
+  return /* @__PURE__ */ React.createElement("svg", { "aria-hidden": "true", width: size, height: size, viewBox: "0 0 24 24", fill, stroke: "currentColor", strokeWidth: "2.25", strokeLinecap: "round", strokeLinejoin: "round", className: "shrink-0 " + className }, (window.LUCIDE[n] || []).map(([Tag, a], i) => /* @__PURE__ */ React.createElement(Tag, { key: i, ...a })));
+}
+function Big({ children, onClick, disabled, icon, className = "" }) {
+  return /* @__PURE__ */ React.createElement("button", { onClick, disabled, className: "fire press flex min-h-14 w-full items-center justify-center gap-2 rounded-2xl px-5 font-display text-xl disabled:opacity-50 " + className }, icon && /* @__PURE__ */ React.createElement(Icon, { n: icon, size: 22 }), children);
+}
+function Soft({ children, onClick, icon, label, on, className = "", disabled }) {
+  return /* @__PURE__ */ React.createElement("button", { onClick, disabled, "aria-label": label, "aria-pressed": on, title: label, className: "flex min-h-11 items-center justify-center gap-2 rounded-xl border-2 px-3 font-semibold transition-colors disabled:opacity-40 " + (on ? "border-f2 bg-raise text-ink " : "border-line bg-panel text-ink hover:bg-raise ") + className }, icon && /* @__PURE__ */ React.createElement(Icon, { n: icon, fill: on && icon === "Heart" ? "currentColor" : "none" }), children);
+}
+const Panel = ({ title, children, className = "", side }) => /* @__PURE__ */ React.createElement("section", { className: "rounded-3xl bg-panel p-4 sm:p-5 " + className }, title && /* @__PURE__ */ React.createElement("div", { className: "mb-3 flex items-center justify-between gap-3" }, /* @__PURE__ */ React.createElement("h2", { className: "text-xl" }, title), side), children);
+function Chips({ label, items, value, onChange }) {
+  return /* @__PURE__ */ React.createElement("div", { role: "group", "aria-label": label, className: "flex flex-wrap gap-2" }, items.map((i) => /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      key: i.id,
+      "aria-pressed": value === i.id,
+      onClick: () => {
+        SFX.tap();
+        onChange(i.id);
+      },
+      className: "min-h-11 rounded-full px-4 text-[15px] font-semibold transition-colors " + (value === i.id ? "fire" : "bg-raise text-ink hover:brightness-125")
+    },
+    i.emoji && /* @__PURE__ */ React.createElement("span", { className: "mr-1.5" }, i.emoji),
+    i.label
+  )));
+}
+function NameField({ id, label, value, onChange, placeholder, help }) {
+  const bad = value.trim() && !E.cleanName(value);
+  return /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("label", { htmlFor: id, className: "mb-1.5 block font-semibold" }, label), /* @__PURE__ */ React.createElement("input", { id, value, maxLength: 20, autoComplete: "off", onChange: (e) => onChange(e.target.value), placeholder, "aria-describedby": id + "h", className: "min-h-12 w-full rounded-xl border-2 border-line bg-bg px-4 text-base placeholder:text-dim" }), /* @__PURE__ */ React.createElement("p", { id: id + "h", className: "mt-1.5 text-sm " + (bad ? "font-semibold text-ink" : "text-dim") }, bad ? "That one won’t pass PG inspection. Try a sillier nickname." : help));
+}
+function Sizzle({ level = 2, busy, size = 130 }) {
+  const s = [0.76, 0.9, 1.04][level - 1], brow = [-4, 0, 6][level - 1];
+  return /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 160 170", width: size, height: size * 170 / 160, role: "img", "aria-label": "Sizzle, the cartoon flame", className: busy ? "shake" : "", style: { overflow: "visible" } }, /* @__PURE__ */ React.createElement("g", { style: { transform: `scale(${s})`, transformOrigin: "80px 165px", transition: "transform .5s cubic-bezier(.2,1.6,.4,1)" } }, /* @__PURE__ */ React.createElement("path", { className: "flameA", fill: "var(--f3)", d: "M80 2c8 26 40 36 48 64 4-6 5-14 3-22 20 24 25 52 17 78-9 29-37 46-68 46s-59-17-68-46c-8-26-1-50 16-70 0 10 3 17 9 22C36 44 68 34 80 2z" }), /* @__PURE__ */ React.createElement("path", { className: "flameB", fill: "var(--f2)", d: "M84 34c4 20 30 32 36 54 3-3 4-8 4-12 12 18 14 36 8 53-8 23-28 36-52 36s-45-13-52-36c-6-19-2-36 9-50 1 8 4 13 9 16 2-24 28-34 38-61z" }), /* @__PURE__ */ React.createElement("path", { className: "flameC", fill: "var(--f1)", d: "M80 74c5 14 30 24 32 50 1 24-13 38-32 38s-34-14-32-38c2-24 26-34 32-50z" }), /* @__PURE__ */ React.createElement("g", { className: "blink" }, /* @__PURE__ */ React.createElement("ellipse", { cx: "63", cy: "112", rx: "10", ry: "12", fill: "#fff" }), /* @__PURE__ */ React.createElement("ellipse", { cx: "97", cy: "112", rx: "10", ry: "12", fill: "#fff" }), /* @__PURE__ */ React.createElement("circle", { cx: busy ? 63 : 66, cy: "114", r: "5.5", fill: "#1c0710" }), /* @__PURE__ */ React.createElement("circle", { cx: busy ? 97 : 94, cy: "114", r: "5.5", fill: "#1c0710" })), /* @__PURE__ */ React.createElement("path", { d: `M51 ${98 - brow / 3}L73 ${96 + brow / 1.6}M109 ${92 - brow / 2}L87 ${92 + brow / 1.6}`, stroke: "#1c0710", strokeWidth: "5", strokeLinecap: "round" }), busy ? /* @__PURE__ */ React.createElement("ellipse", { cx: "80", cy: "140", rx: "8", ry: "9", fill: "#1c0710" }) : level === 1 ? /* @__PURE__ */ React.createElement("path", { d: "M69 135q11 11 22 0", fill: "none", stroke: "#1c0710", strokeWidth: "5", strokeLinecap: "round" }) : /* @__PURE__ */ React.createElement("g", null, /* @__PURE__ */ React.createElement("path", { d: "M64 131h32c0 15-8 21-16 21s-16-6-16-21z", fill: "#1c0710" }), /* @__PURE__ */ React.createElement("path", { d: "M70 146c5-6 15-6 20 0-3 4-6 6-10 6s-7-2-10-6z", fill: "var(--f3)" }))));
+}
+function Stamp() {
+  return /* @__PURE__ */ React.createElement("span", { role: "img", "aria-label": "Rated PG", className: "stamp inline-flex -rotate-[8deg] flex-col items-center rounded-lg border-[3px] border-[#a3270d] px-2 py-0.5 leading-none text-[#a3270d]" }, /* @__PURE__ */ React.createElement("b", { className: "font-display text-2xl font-normal" }, "PG"), /* @__PURE__ */ React.createElement("span", { className: "text-[13px] font-extrabold" }, "inspected"));
+}
+function Ticket({ r, out, small }) {
+  const long = r.text.length > 125;
+  return /* @__PURE__ */ React.createElement("div", { key: r.id, className: "ticket relative rounded-2xl p-4 shadow-[0_8px_0_#0006] sm:p-6 " + (out ? "slideout" : "slidein") }, /* @__PURE__ */ React.createElement("p", { className: "font-display text-balance leading-[1.18] break-words " + (small ? "text-xl" : long ? "text-[1.35rem] sm:text-3xl" : "text-[1.6rem] sm:text-4xl") }, r.text), /* @__PURE__ */ React.createElement("div", { className: "mt-3 flex items-end justify-between gap-3" }, /* @__PURE__ */ React.createElement("p", { className: "text-[15px] font-semibold text-[#6b4966]" }, catOf(r.category).emoji, " ", catOf(r.category).label, /* @__PURE__ */ React.createElement("br", null), levelOf(r.level).emoji, " ", levelOf(r.level).label), /* @__PURE__ */ React.createElement(Stamp, null)));
+}
+function Actions({ r }) {
+  const a = useApp(), fav = a.s.favs.some((f) => f.id === r.id), talking = a.talking === r.id;
+  return /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-4 gap-2" }, [["Copy", "Copy", () => a.copy(r)], ["Share2", "Share", () => a.share(r)], ["Heart", fav ? "Saved" : "Save", () => a.fav(r), fav], [talking ? "Square" : "Volume2", talking ? "Stop" : "Listen", () => a.talk(r), talking]].map(([ic, l, f, on]) => /* @__PURE__ */ React.createElement(Soft, { key: l, icon: ic, onClick: f, on, className: "flex-col !gap-0.5 py-2 text-[14px]" }, l)));
+}
+const LOADING = ["Preheating the jokes…", "Asking a goose for feedback…", "Removing all the bad words…", "Adding a pinch of nonsense…", "Consulting the rubber chicken…", "Flipping the punchline…", "Checking it with a grandma…", "Buttering you up first…", "Warming up the trombone…"];
+function Meter({ level }) {
+  return /* @__PURE__ */ React.createElement("div", { className: "mt-4", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("div", { className: "relative h-4 rounded-full bg-raise" }, /* @__PURE__ */ React.createElement("div", { className: "absolute inset-y-0 left-0 rounded-full transition-[width] duration-500", style: { width: [24, 60, 100][level - 1] + "%", background: "linear-gradient(90deg,var(--f1),var(--f2),var(--f3))" } }), /* @__PURE__ */ React.createElement("span", { className: "absolute -top-2.5 -translate-x-1/2 text-3xl transition-[left] duration-500", style: { left: [22, 58, 95][level - 1] + "%" } }, levelOf(level).emoji)));
+}
+function RoastTab() {
+  const a = useApp(), { s, set } = a, [roast, setRoast] = useLive("roast", () => ({ ...E.local({ age: s.age, level: s.level }), id: "hi" + Date.now().toString(36), at: Date.now() }));
+  const [busy, setBusy] = useState(false), [out, setOut] = useState(false), [msg, setMsg] = useState(LOADING[0]), [burst, setBurst] = useState(0), lock = useRef(false), top = useRef(null);
+  const daily = useMemo(() => E.daily(), [(/* @__PURE__ */ new Date()).toDateString()]);
+  const cook = async (over) => {
+    if (lock.current) return;
+    lock.current = true;
+    stopSpeech();
+    const o = { category: s.cat, age: s.age, level: s.level, name: s.name, ...over };
+    SFX.sizzle();
+    setMsg(pick(LOADING));
+    setBusy(true);
+    setOut(true);
+    const [r] = await Promise.all([E.generate(o), wait(s.motion ? 950 : 250)]);
+    setRoast(r);
+    setOut(false);
+    setBusy(false);
+    setBurst((b) => b + 1);
+    SFX.ding();
+    a.record(r);
+    lock.current = false;
+    const y = top.current && top.current.getBoundingClientRect().top;
+    if (y < -60) top.current.scrollIntoView({ behavior: s.motion ? "smooth" : "auto" });
+  };
+  const surprise = () => {
+    const c = pick(E.CATS.slice(1)).id, l = pick([1, 2, 3]);
+    set({ level: l, cat: c });
+    cook({ category: c, level: l });
+  };
+  const showDaily = () => {
+    SFX.drum();
+    setRoast(daily);
+    setBurst((b) => b + 1);
+    top.current.scrollIntoView({ behavior: s.motion ? "smooth" : "auto" });
+  };
+  return /* @__PURE__ */ React.createElement("div", { className: "grid items-start gap-4 lg:grid-cols-[1.15fr_1fr]" }, /* @__PURE__ */ React.createElement("div", { ref: top, className: "grid scroll-mt-24 gap-3 lg:sticky lg:top-[72px]" }, /* @__PURE__ */ React.createElement("section", { className: "stage relative overflow-hidden rounded-3xl" }, burst > 0 && /* @__PURE__ */ React.createElement("div", { key: burst, "aria-hidden": "true", className: "pointer-events-none absolute inset-0 z-10" }, ["🔥", "😂", catOf(roast.category).emoji, "🤣", "🔥", "✨"].map((e, i) => /* @__PURE__ */ React.createElement("span", { key: i, className: "emojirain", style: { left: 8 + i * 16 + "%", "--dx": rnd(-40, 40) + "px", "--r": rnd(-90, 90) + "deg", animationDelay: i * 60 + "ms" } }, e))), /* @__PURE__ */ React.createElement("div", { className: "flex h-[118px] items-end justify-center sm:h-[170px]" }, /* @__PURE__ */ React.createElement(Sizzle, { level: s.level, busy, size: window.innerWidth < 640 ? 104 : 150 })), /* @__PURE__ */ React.createElement("div", { className: "relative grid min-h-[196px] content-end px-3 pb-2 sm:min-h-[250px] sm:px-6", "aria-live": "polite", "aria-busy": busy }, busy ? /* @__PURE__ */ React.createElement("div", { className: "grid h-full place-content-center pb-8 text-center font-display text-2xl" }, msg) : /* @__PURE__ */ React.createElement(Ticket, { r: roast, out })), /* @__PURE__ */ React.createElement("div", { className: "belt " + (busy ? "run" : "") })), /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-[1fr_auto] gap-2" }, /* @__PURE__ */ React.createElement(Big, { onClick: () => cook(), disabled: busy, className: "min-h-16 !px-2 !text-[clamp(1.2rem,5.8vw,1.6rem)] whitespace-nowrap " + (busy ? "" : "glow") }, busy ? "Roasting…" : "Generate roast 🔥"), /* @__PURE__ */ React.createElement("button", { onClick: surprise, disabled: busy, "aria-label": "Random surprise: random topic and heat", title: "Random surprise", className: "grid w-16 place-content-center rounded-2xl border-2 border-line bg-raise text-ink disabled:opacity-50" }, /* @__PURE__ */ React.createElement(Icon, { n: "Dices", size: 30 }))), /* @__PURE__ */ React.createElement(Actions, { r: roast })), /* @__PURE__ */ React.createElement("div", { className: "grid gap-4" }, /* @__PURE__ */ React.createElement(Panel, { title: "How hot?" }, /* @__PURE__ */ React.createElement("div", { role: "group", "aria-label": "Roast intensity", className: "grid grid-cols-3 gap-2" }, E.LEVELS.map((l) => /* @__PURE__ */ React.createElement("button", { key: l.id, "aria-pressed": s.level === l.id, onClick: () => {
+    SFX.tap();
+    set({ level: l.id });
+  }, className: "min-h-14 rounded-2xl px-1 py-2 font-semibold leading-tight " + (s.level === l.id ? "fire" : "bg-raise") }, l.label, /* @__PURE__ */ React.createElement("span", { className: "mt-0.5 block text-[13px] font-normal " + (s.level === l.id ? "" : "text-dim") }, l.hint)))), /* @__PURE__ */ React.createElement(Meter, { level: s.level })), /* @__PURE__ */ React.createElement(Panel, { title: "Who’s on the grill?" }, /* @__PURE__ */ React.createElement(NameField, { id: "rname", label: "Nickname (optional)", value: s.name, onChange: (name) => set({ name }), placeholder: "Captain Waffles", help: "A silly nickname is best. No real names needed." }), /* @__PURE__ */ React.createElement("p", { className: "mt-4 mb-2 font-semibold" }, "Age range"), /* @__PURE__ */ React.createElement(Chips, { label: "Age range", items: E.AGES, value: s.age, onChange: (age) => set({ age }) })), /* @__PURE__ */ React.createElement(Panel, { title: "Pick a topic" }, /* @__PURE__ */ React.createElement(Chips, { label: "Roast topic", items: E.CATS, value: s.cat, onChange: (cat) => set({ cat }) })), /* @__PURE__ */ React.createElement(Panel, { title: "Roast of the day", side: /* @__PURE__ */ React.createElement("span", { className: "flex items-center gap-1.5 text-sm text-dim" }, /* @__PURE__ */ React.createElement(Icon, { n: "CalendarDays", size: 17 }), (/* @__PURE__ */ new Date()).toLocaleDateString(void 0, { month: "long", day: "numeric" })) }, /* @__PURE__ */ React.createElement("p", { className: "text-lg leading-snug" }, daily.text), /* @__PURE__ */ React.createElement(Soft, { onClick: showDaily, icon: "Flame", className: "mt-3 w-full" }, "Put it on the grill")), /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-2 gap-4 rounded-3xl bg-panel p-5" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("b", { className: "firetext font-display text-4xl font-normal" }, s.count.toLocaleString()), /* @__PURE__ */ React.createElement("p", { className: "text-sm text-dim" }, s.count === 1 ? "roast served" : "roasts served", " on this device")), /* @__PURE__ */ React.createElement("button", { onClick: () => a.go("settings", "badges"), className: "text-left" }, /* @__PURE__ */ React.createElement("b", { className: "firetext font-display text-4xl font-normal" }, s.badges.length, "/", BADGES.length), /* @__PURE__ */ React.createElement("p", { className: "flex items-center text-sm text-dim" }, "achievements", /* @__PURE__ */ React.createElement(Icon, { n: "ChevronRight", size: 16 })))), /* @__PURE__ */ React.createElement("p", { className: "px-2 text-center text-sm text-dim" }, "Only roast people who are happy to play along. If someone isn’t laughing, stop.")));
+}
+const BATTLE0 = { step: "setup", p: [{ name: "", age: "*" }, { name: "", age: "*" }], rounds: 3, mode: "crowd", level: 2, ok: false, round: 1, turn: 0, score: [0, 0], roast: null, votes: [0, 0], log: [] };
+const PNAMES = ["Captain Crispy", "Sir Toastalot"];
+function Fighter({ n, score, active, i }) {
+  return /* @__PURE__ */ React.createElement("div", { className: "relative rounded-2xl border-4 p-3 text-center transition-all duration-300 " + (active ? "fire border-f1 scale-[1.03]" : "border-line bg-panel") }, /* @__PURE__ */ React.createElement("span", { className: "text-4xl" }, i ? "🦊" : "🐲"), /* @__PURE__ */ React.createElement("p", { className: "truncate font-display text-lg leading-tight" }, n), /* @__PURE__ */ React.createElement("p", { key: score, className: "pop font-display text-4xl leading-none" }, score));
+}
+function BattleTab() {
+  const a = useApp(), [b, setB] = useLive("battle", BATTLE0), up = (p) => setB((o) => ({ ...o, ...p })), [busy, setBusy] = useState(false), gone = useRef(false);
+  useEffect(() => {
+    gone.current = false;
+    return () => {
+      gone.current = true;
+    };
+  }, []);
+  const nm = (i) => E.cleanName(b.p[i].name) || PNAMES[i], lead = (b.round - 1) % 2, att = b.turn === 0 ? lead : 1 - lead, def = 1 - att;
+  const setP = (i, v) => up({ p: b.p.map((x, j) => j === i ? { ...x, ...v } : x) });
+  const begin = () => {
+    SFX.drum();
+    up({ step: "turn", round: 1, turn: 0, score: [0, 0], votes: [0, 0], roast: null, log: [] });
+    scrollTo(0, 0);
+  };
+  const fire = async () => {
+    if (busy) return;
+    setBusy(true);
+    SFX.sizzle();
+    const [r] = await Promise.all([E.generate({ category: "any", age: b.p[def].age, level: b.level, name: nm(def) }), wait(a.s.motion ? 800 : 150)]);
+    LIVE.battle = { ...LIVE.battle, step: "shown", roast: r };
+    a.record(r);
+    if (gone.current) return;
+    up({ step: "shown", roast: r });
+    setBusy(false);
+    SFX.boing();
+  };
+  const next = (score) => {
+    stopSpeech();
+    const log = [...b.log, { ...b.roast, by: att, round: b.round }];
+    if (b.turn === 0) return up({ log, score, turn: 1, step: "turn", roast: null });
+    if (b.mode === "crowd") return up({ log, score, step: "vote", votes: [0, 0], roast: null });
+    advance(score, log);
+  };
+  const advance = (score, log) => {
+    if (b.round >= b.rounds) {
+      up({ score, log, step: "end", roast: null });
+      a.bump("battles");
+      confetti();
+      SFX.win();
+      scrollTo(0, 0);
+    } else up({ score, log, round: b.round + 1, turn: 0, step: "turn", roast: null });
+  };
+  const lockVotes = () => {
+    const [x, y] = b.votes;
+    SFX.ding();
+    advance([b.score[0] + (x >= y ? 1 : 0), b.score[1] + (y >= x ? 1 : 0)], b.log);
+  };
+  if (b.step === "setup") return /* @__PURE__ */ React.createElement("div", { className: "mx-auto grid max-w-3xl gap-4" }, /* @__PURE__ */ React.createElement("section", { className: "stage grid grid-cols-[1fr_auto_1fr] items-center rounded-3xl px-4 py-6 text-center" }, /* @__PURE__ */ React.createElement("span", { className: "text-6xl sm:text-7xl" }, "🐲"), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h1", { className: "text-3xl sm:text-5xl" }, "Roast battle"), /* @__PURE__ */ React.createElement("p", { className: "mt-1 text-[#e0cde9]" }, "Two players. One grill.")), /* @__PURE__ */ React.createElement("span", { className: "text-6xl sm:text-7xl" }, "🦊")), /* @__PURE__ */ React.createElement("div", { className: "grid gap-4 sm:grid-cols-2" }, [0, 1].map((i) => /* @__PURE__ */ React.createElement(Panel, { key: i, title: (i ? "🦊" : "🐲") + " Player " + (i + 1) }, /* @__PURE__ */ React.createElement(NameField, { id: "bp" + i, label: "Nickname", value: b.p[i].name, onChange: (name) => setP(i, { name }), placeholder: PNAMES[i], help: "" }), /* @__PURE__ */ React.createElement("label", { htmlFor: "ba" + i, className: "mb-1.5 block font-semibold" }, "Age range"), /* @__PURE__ */ React.createElement("select", { id: "ba" + i, value: b.p[i].age, onChange: (e) => setP(i, { age: e.target.value }), className: "min-h-12 w-full rounded-xl border-2 border-line bg-bg px-3 text-base" }, E.AGES.map((x) => /* @__PURE__ */ React.createElement("option", { key: x.id, value: x.id }, x.long)))))), /* @__PURE__ */ React.createElement(Panel, { title: "The rules" }, /* @__PURE__ */ React.createElement("p", { className: "mb-2 font-semibold" }, "Rounds"), /* @__PURE__ */ React.createElement(Chips, { label: "Rounds", items: [3, 5, 10].map((n) => ({ id: n, label: n + " rounds" })), value: b.rounds, onChange: (rounds) => up({ rounds }) }), /* @__PURE__ */ React.createElement("p", { className: "mt-4 mb-2 font-semibold" }, "Who decides?"), /* @__PURE__ */ React.createElement(Chips, { label: "Scoring", items: [{ id: "crowd", emoji: "👏", label: "Audience votes" }, { id: "manual", emoji: "🔥", label: "Score each roast 1–5" }], value: b.mode, onChange: (mode) => up({ mode }) }), /* @__PURE__ */ React.createElement("p", { className: "mt-4 mb-2 font-semibold" }, "Heat"), /* @__PURE__ */ React.createElement(Chips, { label: "Heat", items: E.LEVELS, value: b.level, onChange: (level) => up({ level }) })), /* @__PURE__ */ React.createElement("label", { className: "flex min-h-14 cursor-pointer items-center gap-3 rounded-2xl bg-panel p-4 font-semibold" }, /* @__PURE__ */ React.createElement("input", { id: "bok", type: "checkbox", checked: b.ok, onChange: (e) => up({ ok: e.target.checked }), className: "size-6 shrink-0 accent-[var(--f2)]" }), "We both agreed to be roasted, and we can stop any time."), /* @__PURE__ */ React.createElement(Big, { onClick: begin, disabled: !b.ok, icon: "Swords" }, "Start the battle"));
+  const top = /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-2 gap-3" }, [0, 1].map((i) => /* @__PURE__ */ React.createElement(Fighter, { key: i, i, n: nm(i), score: b.score[i], active: b.step === "end" ? b.score[i] > b.score[1 - i] : b.step !== "vote" && att === i }))));
+  if (b.step === "end") {
+    const t = b.score[0] === b.score[1], w = b.score[0] > b.score[1] ? 0 : 1;
+    return /* @__PURE__ */ React.createElement("div", { className: "mx-auto grid max-w-2xl gap-4" }, /* @__PURE__ */ React.createElement("section", { className: "stage rounded-3xl p-6 text-center" }, /* @__PURE__ */ React.createElement("div", { className: "pop text-7xl" }, t ? "🤝" : "🏆"), /* @__PURE__ */ React.createElement("h1", { className: "mt-2 text-4xl break-words sm:text-5xl" }, t ? "It’s a perfectly toasted tie!" : nm(w) + " wins!"), /* @__PURE__ */ React.createElement("p", { className: "mt-2 text-lg text-[#e0cde9]" }, t ? "Both of you are equally well done." : `${nm(1 - w)} takes a bow, lightly toasted.`)), top, /* @__PURE__ */ React.createElement("div", { className: "grid gap-3 sm:grid-cols-2" }, /* @__PURE__ */ React.createElement(Big, { onClick: begin, icon: "RotateCcw" }, "Rematch"), /* @__PURE__ */ React.createElement(Soft, { onClick: () => up({ step: "setup" }), icon: "Users", className: "min-h-14" }, "Change players")), /* @__PURE__ */ React.createElement(Panel, { title: "Battle highlights" }, /* @__PURE__ */ React.createElement("ul", { className: "grid gap-3" }, b.log.map((r, i) => /* @__PURE__ */ React.createElement("li", { key: r.id, className: "flex items-start gap-3 border-b border-line pb-3 last:border-0 last:pb-0" }, /* @__PURE__ */ React.createElement("span", { className: "text-2xl" }, r.by ? "🦊" : "🐲"), /* @__PURE__ */ React.createElement("p", { className: "flex-1 leading-snug" }, r.text, r.pts ? /* @__PURE__ */ React.createElement("span", { className: "block text-sm" }, "🔥".repeat(r.pts)) : null), /* @__PURE__ */ React.createElement(FavBtn, { r }))))));
+  }
+  return /* @__PURE__ */ React.createElement("div", { className: "mx-auto grid max-w-2xl gap-4" }, /* @__PURE__ */ React.createElement("div", { className: "flex items-center justify-between" }, /* @__PURE__ */ React.createElement("h1", { className: "text-2xl" }, "Round ", b.round, " of ", b.rounds), /* @__PURE__ */ React.createElement(Soft, { onClick: () => {
+    stopSpeech();
+    up({ step: "setup" });
+  }, icon: "X", className: "!min-h-11" }, "End battle")), top, b.step === "vote" ? /* @__PURE__ */ React.createElement(Panel, null, /* @__PURE__ */ React.createElement("h2", { className: "text-center text-2xl" }, "Audience, who won that round?"), /* @__PURE__ */ React.createElement("p", { className: "mt-1 mb-4 text-center text-dim" }, "Pass the phone around. One tap is one vote."), /* @__PURE__ */ React.createElement("ul", { className: "mb-4 grid gap-2 text-[15px]" }, b.log.slice(-2).map((r) => /* @__PURE__ */ React.createElement("li", { key: r.id, className: "rounded-xl bg-raise p-3" }, r.by ? "🦊" : "🐲", " ", r.text))), /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-2 gap-3" }, [0, 1].map((i) => /* @__PURE__ */ React.createElement("button", { key: i, onClick: () => {
+    tone(500 + b.votes[i] * 40, 0, 0.1);
+    up({ votes: b.votes.map((v, j) => j === i ? v + 1 : v) });
+  }, "aria-label": `Vote for ${nm(i)}`, className: "min-h-32 rounded-2xl border-4 border-f2 bg-raise p-3 active:scale-95 transition-transform" }, /* @__PURE__ */ React.createElement("span", { className: "text-4xl" }, i ? "🦊" : "🐲"), /* @__PURE__ */ React.createElement("b", { className: "block truncate" }, nm(i)), /* @__PURE__ */ React.createElement("span", { key: b.votes[i], className: "pop block font-display text-3xl" }, b.votes[i])))), /* @__PURE__ */ React.createElement("div", { className: "mt-4 grid grid-cols-[auto_1fr] gap-2" }, /* @__PURE__ */ React.createElement(Soft, { icon: "RotateCcw", onClick: () => up({ votes: [0, 0] }) }, "Reset"), /* @__PURE__ */ React.createElement(Big, { onClick: lockVotes, disabled: !(b.votes[0] + b.votes[1]) }, "Lock in the votes"))) : /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("section", { className: "stage overflow-hidden rounded-3xl" }, /* @__PURE__ */ React.createElement("div", { className: "flex h-[110px] items-end justify-center" }, /* @__PURE__ */ React.createElement(Sizzle, { level: b.level, busy, size: 98 })), /* @__PURE__ */ React.createElement("div", { className: "grid min-h-[190px] content-end px-3 pb-2 sm:px-6", "aria-live": "polite" }, b.roast ? /* @__PURE__ */ React.createElement(Ticket, { r: b.roast }) : /* @__PURE__ */ React.createElement("div", { className: "grid place-content-center pb-12 text-center" }, /* @__PURE__ */ React.createElement("p", { className: "font-display text-2xl break-words" }, busy ? "Loading the grill…" : `${nm(att)}, you’re up!`), /* @__PURE__ */ React.createElement("p", { className: "mt-1 text-[#e0cde9]" }, "Your target is ", nm(def), "."))), /* @__PURE__ */ React.createElement("div", { className: "belt " + (busy ? "run" : "") })), b.step === "turn" ? /* @__PURE__ */ React.createElement(Big, { onClick: fire, disabled: busy, icon: "Flame" }, busy ? "Roasting…" : "Fire the roast") : /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-2 gap-2" }, /* @__PURE__ */ React.createElement(Soft, { icon: a.talking === b.roast.id ? "Square" : "Volume2", onClick: () => a.talk(b.roast) }, a.talking === b.roast.id ? "Stop" : "Read it aloud"), /* @__PURE__ */ React.createElement(Soft, { icon: "RefreshCw", onClick: fire, disabled: busy }, "Swap this roast")), b.mode === "manual" ? /* @__PURE__ */ React.createElement(Panel, null, /* @__PURE__ */ React.createElement("h2", { className: "text-center text-xl" }, "How well done was that?"), /* @__PURE__ */ React.createElement("div", { className: "mt-3 grid grid-cols-5 gap-2" }, [1, 2, 3, 4, 5].map((n) => /* @__PURE__ */ React.createElement("button", { key: n, "aria-label": n + " out of 5 flames", onClick: () => {
+    SFX.ding();
+    b.roast.pts = n;
+    next(b.score.map((x, i) => i === att ? x + n : x));
+  }, className: "min-h-16 rounded-2xl bg-raise font-display text-2xl transition-transform active:scale-90" }, n, /* @__PURE__ */ React.createElement("span", { className: "block text-lg leading-none" }, "🔥"))))) : /* @__PURE__ */ React.createElement(Big, { onClick: () => {
+    SFX.tap();
+    next(b.score);
+  }, icon: "ChevronRight" }, b.turn === 0 ? `Now ${nm(def)} strikes back` : "Take it to the audience"))));
+}
+function FavBtn({ r }) {
+  const a = useApp(), on = a.s.favs.some((f) => f.id === r.id);
+  return /* @__PURE__ */ React.createElement(Soft, { icon: "Heart", on, label: on ? "Remove from favorites" : "Save to favorites", onClick: () => a.fav(r), className: "w-11 !px-0" });
+}
+const PARTY0 = { step: "setup", names: ["", "", ""], rounds: 5, level: 2, round: 0, rot: 0, last: -1, who: -1, roast: null, tally: {} };
+const FACES = ["🐸", "🦄", "🐙", "🦖", "🐼", "🦊", "🐵", "🦉", "🐷", "🐯", "🐨", "🦆"];
+function Wheel({ names, rot, spinning, ms }) {
+  const n = names.length, R = 148, pt = (d) => {
+    const t = (d - 90) * Math.PI / 180;
+    return [160 + R * Math.cos(t), 160 + R * Math.sin(t)].map((v) => v.toFixed(2)).join(" ");
+  }, cols = ["var(--f2)", "#4b2470", "var(--f1)", "var(--f3)", "#7a3fb0"];
+  const col = (i) => n % 5 === 1 && i === n - 1 ? cols[2] : cols[i % 5], dark = (c) => c === "#4b2470" || c === "#7a3fb0" || c === "var(--f3)";
+  return /* @__PURE__ */ React.createElement("div", { className: "relative mx-auto w-full max-w-[340px]" }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 320 320", role: "img", "aria-label": "Wheel with " + names.join(", "), className: "block w-full", style: { transform: `rotate(${rot}deg)`, transition: spinning ? `transform ${ms}ms cubic-bezier(.12,.75,.12,1)` : "none" } }, /* @__PURE__ */ React.createElement("circle", { cx: "160", cy: "160", r: "157", fill: "#fff6e4" }), names.map((x, i) => {
+    const w = 360 / n, c = col(i);
+    return /* @__PURE__ */ React.createElement("g", { key: i }, /* @__PURE__ */ React.createElement("path", { d: `M160 160L${pt(i * w)}A${R} ${R} 0 ${w > 180 ? 1 : 0} 1 ${pt((i + 1) * w)}Z`, fill: c }), /* @__PURE__ */ React.createElement("g", { transform: `rotate(${(i + 0.5) * w} 160 160)` }, /* @__PURE__ */ React.createElement("text", { x: "160", y: "46", textAnchor: "middle", fontSize: n > 9 ? 20 : 28 }, FACES[i]), /* @__PURE__ */ React.createElement("text", { transform: "translate(160 60) rotate(90)", y: "5", fontSize: n > 8 ? 13 : 16, fontWeight: "800", fill: dark(c) ? "#fff" : "#1c0710", fontFamily: "Figtree,sans-serif" }, x.length > 9 ? x.slice(0, 8) + "…" : x)));
+  }), /* @__PURE__ */ React.createElement("circle", { cx: "160", cy: "160", r: "25", fill: "#1c0710", stroke: "#fff6e4", strokeWidth: "6" }), /* @__PURE__ */ React.createElement("text", { x: "160", y: "169", textAnchor: "middle", fontSize: "25" }, "🔥")), /* @__PURE__ */ React.createElement("svg", { "aria-hidden": "true", viewBox: "0 0 40 44", className: "absolute -top-3 left-1/2 w-11 -translate-x-1/2" }, /* @__PURE__ */ React.createElement("path", { d: "M4 4h32L20 42z", fill: "#fff6e4", stroke: "#1c0710", strokeWidth: "5", strokeLinejoin: "round" })));
+}
+function PartyTab() {
+  const a = useApp(), [p, setP] = useLive("party", PARTY0), up = (v) => setP((o) => ({ ...o, ...v })), [spin, setSpin] = useState(false), timers = useRef([]), box = useRef(null);
+  useEffect(() => () => timers.current.forEach(clearTimeout), []);
+  const names = p.names.map((x, i) => E.cleanName(x) || "Player " + (i + 1)), ms = a.s.motion ? 4200 : 60;
+  const mute = /* @__PURE__ */ React.createElement(Soft, { label: a.s.sound ? "Mute sounds" : "Turn sounds on", icon: a.s.sound ? "Volume2" : "VolumeX", onClick: () => a.set({ sound: !a.s.sound }), className: "w-11 !px-0" });
+  const start = () => {
+    SFX.drum();
+    up({ step: "play", round: 0, tally: {}, last: -1, who: -1, roast: null });
+    scrollTo(0, 0);
+  };
+  const go = () => {
+    if (spin) return;
+    stopSpeech();
+    const n = names.length;
+    let who;
+    do
+      who = Math.floor(Math.random() * n);
+    while (n > 1 && who === p.last);
+    const w = 360 / n, target = (360 - ((who + 0.5) * w + rnd(-0.32, 0.32) * w) + 720) % 360, rot = p.rot - p.rot % 360 + 360 * 6 + target;
+    setSpin(true);
+    up({ who: -1, roast: null });
+    requestAnimationFrame(() => up({ rot }));
+    if (a.s.motion) {
+      let t = 0;
+      for (let i = 0; i < 34; i++) {
+        t += 28 + i * i * 0.22;
+        timers.current.push(setTimeout(SFX.tick, t));
+      }
+    }
+    timers.current.push(setTimeout(() => {
+      const r = finishRoast(names[who]);
+      setSpin(false);
+      up({ who, last: who, roast: r, round: p.round + 1, tally: { ...p.tally, [who]: (p.tally[who] || 0) + 1 } });
+      a.record(r);
+      a.bump("rounds");
+      SFX.boing();
+      confetti();
+      setTimeout(() => box.current && box.current.scrollIntoView({ block: "center", behavior: a.s.motion ? "smooth" : "auto" }), 60);
+    }, ms + 80));
+  };
+  const finishRoast = (name) => {
+    const r = E.local({ category: "any", age: "*", level: p.level });
+    return { ...r, id: "p" + Date.now().toString(36), at: Date.now(), text: /^Your? /.test(r.text) ? `${name}, y${r.text.slice(1)}` : `${name}! ${r.text}` };
+  };
+  const over = p.rounds && p.round >= p.rounds;
+  if (p.step === "setup") return /* @__PURE__ */ React.createElement("div", { className: "mx-auto grid max-w-3xl items-start gap-4 sm:grid-cols-2" }, /* @__PURE__ */ React.createElement("section", { className: "stage grid content-center gap-3 overflow-hidden rounded-3xl p-5 text-center sm:sticky sm:top-[72px]" }, /* @__PURE__ */ React.createElement("h1", { className: "text-3xl sm:text-4xl" }, "Family party"), /* @__PURE__ */ React.createElement(Wheel, { names, rot: 0 }), /* @__PURE__ */ React.createElement("p", { className: "text-[#e0cde9]" }, "Spin the wheel. Whoever it picks gets a family-friendly roast.")), /* @__PURE__ */ React.createElement("div", { className: "grid gap-4" }, /* @__PURE__ */ React.createElement(Panel, { title: "Who’s playing?", side: /* @__PURE__ */ React.createElement("span", { className: "text-sm text-dim" }, p.names.length, " of 12") }, /* @__PURE__ */ React.createElement("div", { className: "grid gap-2" }, p.names.map((x, i) => /* @__PURE__ */ React.createElement("div", { key: i, className: "flex items-center gap-2" }, /* @__PURE__ */ React.createElement("span", { className: "text-2xl" }, FACES[i]), /* @__PURE__ */ React.createElement("input", { id: "pp" + i, "aria-label": "Player " + (i + 1) + " nickname", value: x, maxLength: 20, autoComplete: "off", placeholder: "Player " + (i + 1), onChange: (e) => up({ names: p.names.map((y, j) => j === i ? e.target.value : y) }), className: "min-h-12 flex-1 rounded-xl border-2 bg-bg px-3 text-base placeholder:text-dim " + (x.trim() && !E.cleanName(x) ? "border-f3" : "border-line") }), /* @__PURE__ */ React.createElement(Soft, { icon: "X", label: "Remove player " + (i + 1), disabled: p.names.length <= 2, onClick: () => up({ names: p.names.filter((_, j) => j !== i), rot: 0 }), className: "w-11 !px-0" })))), p.names.some((x) => x.trim() && !E.cleanName(x)) && /* @__PURE__ */ React.createElement("p", { className: "mt-2 text-sm font-semibold" }, "One nickname didn’t pass PG inspection, so it won’t be used."), /* @__PURE__ */ React.createElement(Soft, { icon: "Plus", disabled: p.names.length >= 12, onClick: () => up({ names: [...p.names, ""] }), className: "mt-3 w-full" }, "Add a player"), /* @__PURE__ */ React.createElement("p", { className: "mt-2 text-sm text-dim" }, "Nicknames only. No real names needed.")), /* @__PURE__ */ React.createElement(Panel, { title: "Party settings", side: mute }, /* @__PURE__ */ React.createElement("p", { className: "mb-2 font-semibold" }, "Rounds"), /* @__PURE__ */ React.createElement(Chips, { label: "Rounds", items: [5, 10, 20, 0].map((n) => ({ id: n, label: n ? String(n) : "Endless" })), value: p.rounds, onChange: (rounds) => up({ rounds }) }), /* @__PURE__ */ React.createElement("p", { className: "mt-4 mb-2 font-semibold" }, "Heat"), /* @__PURE__ */ React.createElement(Chips, { label: "Heat", items: E.LEVELS, value: p.level, onChange: (level) => up({ level }) })), /* @__PURE__ */ React.createElement(Big, { onClick: start, icon: "PartyPopper" }, "Start the party")));
+  const most = Math.max(0, ...Object.values(p.tally)), stars = names.filter((_, i) => p.tally[i] === most && most);
+  if (p.step === "end") return /* @__PURE__ */ React.createElement("div", { className: "mx-auto grid max-w-2xl gap-4" }, /* @__PURE__ */ React.createElement("section", { className: "stage rounded-3xl p-6 text-center" }, /* @__PURE__ */ React.createElement("div", { className: "pop text-7xl" }, "🎉"), /* @__PURE__ */ React.createElement("h1", { className: "mt-2 text-4xl" }, "That’s a wrap!"), /* @__PURE__ */ React.createElement("p", { className: "mt-2 text-lg break-words text-[#e0cde9]" }, stars.length === 1 ? `${stars[0]} is the most roasted, so ${stars[0]} gets the biggest slice of dessert.` : `Most roasted: ${stars.join(", ")}. Split the biggest dessert.`)), /* @__PURE__ */ React.createElement(Panel, { title: "Roast count" }, /* @__PURE__ */ React.createElement("ul", { className: "grid gap-3" }, names.map((x, i) => /* @__PURE__ */ React.createElement("li", { key: i, className: "grid grid-cols-[auto_6rem_1fr_auto] items-center gap-2" }, /* @__PURE__ */ React.createElement("span", { className: "text-2xl" }, FACES[i]), /* @__PURE__ */ React.createElement("span", { className: "truncate font-semibold" }, x), /* @__PURE__ */ React.createElement("span", { className: "h-4 rounded-full bg-raise" }, /* @__PURE__ */ React.createElement("span", { className: "fire block h-full rounded-full", style: { width: (p.tally[i] || 0) / (most || 1) * 100 + "%" } })), /* @__PURE__ */ React.createElement("b", null, p.tally[i] || 0))))), /* @__PURE__ */ React.createElement(Big, { onClick: start, icon: "RotateCcw" }, "Play again"), /* @__PURE__ */ React.createElement(Soft, { icon: "Users", onClick: () => up({ step: "setup" }), className: "min-h-14" }, "Change players"));
+  return /* @__PURE__ */ React.createElement("div", { className: "mx-auto grid max-w-2xl gap-4" }, /* @__PURE__ */ React.createElement("div", { className: "flex items-center justify-between gap-2" }, /* @__PURE__ */ React.createElement("h1", { className: "flex-1 text-2xl" }, p.rounds ? `Round ${Math.min(p.round + (p.roast ? 0 : 1), p.rounds)} of ${p.rounds}` : `Round ${p.round + (p.roast ? 0 : 1)}`), mute, /* @__PURE__ */ React.createElement(Soft, { icon: "X", onClick: () => {
+    timers.current.forEach(clearTimeout);
+    setSpin(false);
+    stopSpeech();
+    up({ step: p.round ? "end" : "setup" });
+  } }, "End party")), /* @__PURE__ */ React.createElement("section", { className: "stage rounded-3xl p-5" }, /* @__PURE__ */ React.createElement(Wheel, { names, rot: p.rot, spinning: spin, ms })), /* @__PURE__ */ React.createElement("div", { ref: box, className: "grid gap-3", "aria-live": "polite" }, p.roast && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("p", { className: "pop text-center font-display text-3xl break-words" }, FACES[p.who], " ", names[p.who], "!"), /* @__PURE__ */ React.createElement(Ticket, { r: p.roast }), /* @__PURE__ */ React.createElement(Actions, { r: p.roast })), over && !spin && p.roast ? /* @__PURE__ */ React.createElement(Big, { icon: "Trophy", onClick: () => {
+    SFX.win();
+    confetti();
+    up({ step: "end" });
+    scrollTo(0, 0);
+  } }, "See the results") : /* @__PURE__ */ React.createElement(Big, { icon: "Shuffle", disabled: spin, onClick: () => {
+    scrollTo({ top: 0, behavior: a.s.motion ? "smooth" : "auto" });
+    go();
+  } }, spin ? "Round and round…" : p.roast ? "Spin again" : "Spin the wheel"), p.roast && !spin && /* @__PURE__ */ React.createElement(Soft, { icon: "RefreshCw", onClick: () => {
+    SFX.womp();
+    up({ roast: finishRoast(names[p.who]) });
+  } }, "Swap this roast")));
+}
+function FavTab() {
+  const a = useApp(), [view, setView] = useLive("favview", "favs"), [sure, setSure] = useState(false), list = a.s[view], isFav = view === "favs";
+  useEffect(() => setSure(false), [view]);
+  const when = (t) => {
+    const d = new Date(t), now = /* @__PURE__ */ new Date();
+    return d.toDateString() === now.toDateString() ? "Today, " + d.toLocaleTimeString(void 0, { hour: "numeric", minute: "2-digit" }) : d.toLocaleDateString(void 0, { month: "short", day: "numeric" });
+  };
+  return /* @__PURE__ */ React.createElement("div", { className: "mx-auto grid max-w-3xl gap-4" }, /* @__PURE__ */ React.createElement("h1", { className: "text-3xl" }, isFav ? "Your favorites" : "Recent roasts"), /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-2 gap-1 rounded-2xl bg-panel p-1" }, [["favs", "Heart", "Favorites"], ["history", "History", "History"]].map(([id, ic, l]) => /* @__PURE__ */ React.createElement("button", { key: id, "aria-pressed": view === id, onClick: () => {
+    SFX.tap();
+    setView(id);
+  }, className: "flex min-h-12 items-center justify-center gap-2 rounded-xl font-semibold " + (view === id ? "fire" : "") }, /* @__PURE__ */ React.createElement(Icon, { n: ic }), l, " (", a.s[id].length, ")"))), !list.length ? /* @__PURE__ */ React.createElement("div", { className: "grid justify-items-center gap-3 rounded-3xl bg-panel px-6 py-10 text-center" }, /* @__PURE__ */ React.createElement(Sizzle, { level: 1, size: 110 }), /* @__PURE__ */ React.createElement("p", { className: "font-display text-2xl" }, isFav ? "Nothing saved yet" : "The grill is cold"), /* @__PURE__ */ React.createElement("p", { className: "max-w-sm text-dim" }, isFav ? "Tap Save under a roast you love and it will wait for you here." : "Roasts you generate show up here, newest first."), /* @__PURE__ */ React.createElement(Big, { onClick: () => a.go("roast"), className: "max-w-xs" }, "Get a roast")) : /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("ul", { className: "grid gap-3" }, list.map((r) => /* @__PURE__ */ React.createElement("li", { key: r.id, className: "rise rounded-2xl bg-panel p-4" }, /* @__PURE__ */ React.createElement("p", { className: "text-lg leading-snug font-semibold break-words" }, r.text), /* @__PURE__ */ React.createElement("p", { className: "mt-1 text-sm text-dim" }, catOf(r.category).emoji, " ", catOf(r.category).label, ", ", levelOf(r.level).label, ". ", when(r.at)), /* @__PURE__ */ React.createElement("div", { className: "mt-3 flex flex-wrap gap-2" }, /* @__PURE__ */ React.createElement(Soft, { icon: "Copy", label: "Copy", onClick: () => a.copy(r), className: "w-11 !px-0" }), /* @__PURE__ */ React.createElement(Soft, { icon: a.talking === r.id ? "Square" : "Volume2", label: a.talking === r.id ? "Stop" : "Read aloud", onClick: () => a.talk(r), className: "w-11 !px-0" }), /* @__PURE__ */ React.createElement(Soft, { icon: "Share2", label: "Share", onClick: () => a.share(r), className: "w-11 !px-0" }), !isFav && /* @__PURE__ */ React.createElement(FavBtn, { r }), /* @__PURE__ */ React.createElement(Soft, { icon: "Trash2", label: "Delete", onClick: () => {
+    a.set({ [view]: list.filter((x) => x.id !== r.id) });
+    a.toast("Deleted", () => a.set({ [view]: list }));
+  }, className: "ml-auto w-11 !px-0" }))))), sure ? /* @__PURE__ */ React.createElement("div", { className: "rounded-2xl border-2 border-f3 bg-panel p-4" }, /* @__PURE__ */ React.createElement("p", { className: "font-semibold" }, isFav ? `Delete all ${list.length} favorites?` : `Clear all ${list.length} recent roasts? Favorites stay safe.`), /* @__PURE__ */ React.createElement("div", { className: "mt-3 grid grid-cols-2 gap-2" }, /* @__PURE__ */ React.createElement(Soft, { onClick: () => setSure(false) }, "Keep them"), /* @__PURE__ */ React.createElement(Soft, { icon: "Trash2", onClick: () => {
+    a.set({ [view]: [] });
+    a.toast("All cleared");
+  } }, isFav ? "Delete all" : "Clear history"))) : /* @__PURE__ */ React.createElement(Soft, { icon: "Trash2", onClick: () => setSure(true) }, isFav ? "Delete all favorites" : "Clear history")));
+}
+function Toggle({ id, label, help, on, onChange }) {
+  return /* @__PURE__ */ React.createElement("div", { className: "flex min-h-14 items-center justify-between gap-4 border-b border-line py-3 last:border-0" }, /* @__PURE__ */ React.createElement("span", { id }, /* @__PURE__ */ React.createElement("b", { className: "font-semibold" }, label), /* @__PURE__ */ React.createElement("span", { className: "block text-sm text-dim" }, help)), /* @__PURE__ */ React.createElement("button", { role: "switch", "aria-checked": on, "aria-labelledby": id, onClick: () => onChange(!on), className: "relative h-9 w-16 shrink-0 rounded-full border-2 transition-colors " + (on ? "fire border-transparent" : "border-line bg-raise") }, /* @__PURE__ */ React.createElement("span", { className: "absolute top-0.5 left-0.5 size-7 rounded-full transition-transform " + (on ? "translate-x-7 bg-char" : "bg-dim") })));
+}
+function SettingsTab() {
+  const a = useApp(), { s, set } = a, [sure, setSure] = useState(false), badges = useRef(null);
+  useEffect(() => {
+    if (a.jump === "badges" && badges.current) badges.current.scrollIntoView();
+  }, []);
+  const test = { id: "test", text: "Your umbrella turns inside out just to feel something new." };
+  return /* @__PURE__ */ React.createElement("div", { className: "mx-auto grid max-w-5xl items-start gap-4 lg:grid-cols-2" }, /* @__PURE__ */ React.createElement("h1", { className: "text-3xl lg:col-span-2" }, "Settings"), /* @__PURE__ */ React.createElement(Panel, { title: "Look" }, /* @__PURE__ */ React.createElement(Toggle, { id: "tl", label: "Light mode", help: "Swap the night grill for a sunny barbecue.", on: s.lite, onChange: (lite) => set({ lite }) }), /* @__PURE__ */ React.createElement(Toggle, { id: "tm", label: "Animations", help: "Flames, confetti and flying emojis.", on: s.motion, onChange: (motion) => set({ motion }) }), /* @__PURE__ */ React.createElement("p", { className: "mt-4 mb-2 font-semibold" }, "Fire color"), /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-3 gap-2" }, SKINS.map((k) => {
+    const open = !k.badge || s.badges.includes(k.badge), b = BADGES.find((x) => x.id === k.badge);
+    return /* @__PURE__ */ React.createElement("button", { key: k.id, "aria-pressed": s.skin === k.id, "aria-disabled": !open, onClick: () => open ? (SFX.ding(), set({ skin: k.id })) : (SFX.womp(), a.toast(`Locked. ${b.how} to unlock ${k.name}.`)), className: "rounded-2xl border-[3px] p-2 text-center " + (s.skin === k.id ? "border-ink" : "border-line") }, /* @__PURE__ */ React.createElement("span", { className: "grid h-14 place-content-center rounded-xl text-char " + (open ? "" : "opacity-55"), style: { background: `linear-gradient(180deg,${k.c})` } }, /* @__PURE__ */ React.createElement(Icon, { n: !open ? "Lock" : s.skin === k.id ? "Check" : "Flame", size: 24 })), /* @__PURE__ */ React.createElement("b", { className: "mt-1 block text-[14px] leading-tight font-semibold" }, k.name), !open && /* @__PURE__ */ React.createElement("span", { className: "block text-[13px] leading-tight text-dim" }, b.how));
+  }))), /* @__PURE__ */ React.createElement("div", { className: "grid gap-4" }, /* @__PURE__ */ React.createElement(Panel, { title: "Sound" }, /* @__PURE__ */ React.createElement(Toggle, { id: "ts", label: "Sound effects", help: "Sizzles, drums and one sad trombone.", on: s.sound, onChange: (sound) => {
+    soundOn = sound;
+    set({ sound });
+    SFX.ding();
+  } })), /* @__PURE__ */ React.createElement(Panel, { title: "Voice" }, /* @__PURE__ */ React.createElement("div", { className: "grid gap-2", role: "group", "aria-label": "Voice style" }, VOICES.map((v) => /* @__PURE__ */ React.createElement("button", { key: v.id, "aria-pressed": s.voice === v.id, onClick: () => {
+    SFX.tap();
+    set({ voice: v.id });
+  }, className: "flex min-h-12 items-center gap-3 rounded-xl px-4 text-left font-semibold " + (s.voice === v.id ? "fire" : "bg-raise") }, /* @__PURE__ */ React.createElement("span", { className: "text-2xl" }, v.emoji), v.name))), /* @__PURE__ */ React.createElement("label", { htmlFor: "spd", className: "mt-4 flex justify-between font-semibold" }, "Speed", /* @__PURE__ */ React.createElement("span", null, s.speed.toFixed(1), "×")), /* @__PURE__ */ React.createElement("input", { id: "spd", type: "range", min: ".5", max: "1.6", step: ".1", value: s.speed, onChange: (e) => set({ speed: +e.target.value }) }), /* @__PURE__ */ React.createElement("label", { htmlFor: "pit", className: "flex justify-between font-semibold" }, "Pitch", /* @__PURE__ */ React.createElement("span", null, s.pitch.toFixed(1), "×")), /* @__PURE__ */ React.createElement("input", { id: "pit", type: "range", min: ".5", max: "1.6", step: ".1", value: s.pitch, onChange: (e) => set({ pitch: +e.target.value }) }), /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-[1fr_auto] gap-2" }, /* @__PURE__ */ React.createElement(Soft, { icon: a.talking === "test" ? "Square" : "Play", onClick: () => a.talk(test) }, a.talking === "test" ? "Stop" : "Test this voice"), /* @__PURE__ */ React.createElement(Soft, { icon: "RotateCcw", label: "Reset speed and pitch", onClick: () => set({ speed: 1, pitch: 1 }) })), /* @__PURE__ */ React.createElement("p", { className: "mt-2 text-sm text-dim" }, "Voices come from your device, so they sound different on each phone. Pitch has no effect on some devices."))), /* @__PURE__ */ React.createElement("div", { ref: badges, className: "scroll-mt-24 lg:col-span-2" }, /* @__PURE__ */ React.createElement(Panel, { title: "Achievements", side: /* @__PURE__ */ React.createElement("span", { className: "text-dim" }, s.badges.length, " of ", BADGES.length) }, /* @__PURE__ */ React.createElement("ul", { className: "grid gap-3 sm:grid-cols-2" }, BADGES.map((b) => {
+    const got = s.badges.includes(b.id), [n, of] = b.at(s), skin = SKINS.find((k) => k.badge === b.id);
+    return /* @__PURE__ */ React.createElement("li", { key: b.id, className: "flex items-center gap-3" }, /* @__PURE__ */ React.createElement("span", { className: "grid size-13 shrink-0 place-content-center rounded-2xl " + (got ? "fire" : "bg-raise text-dim") }, /* @__PURE__ */ React.createElement(Icon, { n: b.icon, size: 26 })), /* @__PURE__ */ React.createElement("div", { className: "flex-1" }, /* @__PURE__ */ React.createElement("b", { className: "font-semibold" }, b.name), /* @__PURE__ */ React.createElement("p", { className: "text-sm text-dim" }, b.how, skin ? `. Unlocks ${skin.name}` : ""), !got && /* @__PURE__ */ React.createElement("div", { className: "mt-1.5 h-2 rounded-full bg-raise" }, /* @__PURE__ */ React.createElement("div", { className: "fire h-full rounded-full", style: { width: Math.min(100, n / of * 100) + "%" } }))), /* @__PURE__ */ React.createElement("span", { className: "text-sm font-semibold" }, got ? /* @__PURE__ */ React.createElement(Icon, { n: "Check" }) : `${Math.min(n, of)}/${of}`));
+  })))), /* @__PURE__ */ React.createElement(Panel, { title: "House rules" }, /* @__PURE__ */ React.createElement("ul", { className: "grid list-disc gap-1.5 pl-5" }, /* @__PURE__ */ React.createElement("li", null, "Roast only people who said yes, and stop the moment it isn’t fun."), /* @__PURE__ */ React.createElement("li", null, "Jokes are about habits, gadgets and geese. Never looks, bodies, health, money, background or anyone’s worth."), /* @__PURE__ */ React.createElement("li", null, "Kids don’t need a real name, a photo or any personal details to play."), /* @__PURE__ */ React.createElement("li", null, "Rude nicknames are blocked."))), /* @__PURE__ */ React.createElement(Panel, { title: "Your data" }, /* @__PURE__ */ React.createElement("p", { className: "text-dim" }, "Favorites, history and settings are kept in this browser only. Clearing your browser data deletes them."), sure ? /* @__PURE__ */ React.createElement("div", { className: "mt-3" }, /* @__PURE__ */ React.createElement("p", { className: "font-semibold" }, "Erase favorites, history, achievements and settings?"), /* @__PURE__ */ React.createElement("div", { className: "mt-2 grid grid-cols-2 gap-2" }, /* @__PURE__ */ React.createElement(Soft, { onClick: () => setSure(false) }, "Keep it all"), /* @__PURE__ */ React.createElement(Soft, { icon: "Trash2", onClick: () => {
+    set({ ...DEFAULTS, stats: { ...DEFAULTS.stats }, met: true });
+    setSure(false);
+    a.toast("Factory reset complete");
+  } }, "Erase"))) : /* @__PURE__ */ React.createElement(Soft, { icon: "Trash2", onClick: () => setSure(true), className: "mt-3 w-full" }, "Reset everything"), /* @__PURE__ */ React.createElement("p", { className: "mt-4 text-sm text-dim" }, "The kitchen can cook ", (Math.floor(E.count() / 1e3) * 1e3).toLocaleString(), "+ different roasts."), /* @__PURE__ */ React.createElement("div", { className: "mt-3 flex gap-2" }, /* @__PURE__ */ React.createElement("claude-people", null), /* @__PURE__ */ React.createElement("claude-comment", null))));
+}
+const CARDS = [
+  { id: "grill", name: "Night grill", bg: ["#0b0710", "#3a1050"], f: ["#ffd23f", "#ff8a1f", "#f0391b"], ink: "#fff4e6" },
+  { id: "lava", name: "Lava", bg: ["#ffb21f", "#e8290f"], f: ["#fff0a0", "#ffce2e", "#7a0c1c"], ink: "#2a0508" },
+  { id: "blue", name: "Blue flame", bg: ["#050b24", "#123a8c"], f: ["#d4fbff", "#38b6ff", "#3a55f5"], ink: "#effbff" },
+  { id: "candy", name: "Cotton candy", bg: ["#ffe3f1", "#ff9ccc"], f: ["#fff3b8", "#ff6fb5", "#b32583"], ink: "#470a37" },
+  { id: "slime", name: "Slime", bg: ["#0c1f10", "#1e5c2b"], f: ["#f2ff8a", "#8fe33a", "#2bab5a"], ink: "#f4ffe0" },
+  { id: "toast", name: "Burnt toast", bg: ["#fff4dc", "#f6d29b"], f: ["#ffd23f", "#f58220", "#a93612"], ink: "#3b170c" }
+];
+const SIZES = [{ id: "post", label: "Post", h: 1350 }, { id: "square", label: "Square", h: 1080 }, { id: "story", label: "Story", h: 1920 }];
+function paint(cv, text, t, H) {
+  const W = 1080, x = cv.getContext("2d");
+  cv.width = W;
+  cv.height = H;
+  const g = x.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, t.bg[0]);
+  g.addColorStop(1, t.bg[1]);
+  x.fillStyle = g;
+  x.fillRect(0, 0, W, H);
+  const base = H * 0.2;
+  [[1, t.f[2], 5, 0.2], [0.72, t.f[1], 6, 0.9], [0.42, t.f[0], 7, 0.5]].forEach(([k, c, n, o]) => {
+    x.fillStyle = c;
+    x.beginPath();
+    x.moveTo(-60, H);
+    const w = (W + 120) / n;
+    for (let i = 0; i < n; i++) {
+      const l = -60 + i * w, top2 = H - base * k * (0.8 + 0.45 * Math.abs(Math.sin(i * 2.3 + o * 4))), v = H - base * k * 0.32;
+      x.lineTo(l, v);
+      x.bezierCurveTo(l + w * 0.1, v - (v - top2) * 0.5, l + w * 0.62, v - (v - top2) * 0.55, l + w * 0.5, top2);
+      x.bezierCurveTo(l + w * 0.95, top2 + (v - top2) * 0.4, l + w * 0.95, v - (v - top2) * 0.3, l + w, v);
+    }
+    x.lineTo(W + 60, H);
+    x.closePath();
+    x.fill();
+  });
+  const F = '"Bagel Fat One","Arial Rounded MT Bold",sans-serif', max = H - base - 400 - (H > 1500 ? 260 : 0), y0 = H > 1500 ? 330 : 220;
+  let fs = 124, lines;
+  do {
+    fs -= 4;
+    x.font = `${fs}px ${F}`;
+    lines = [];
+    let l = "";
+    for (const w of text.split(" ")) {
+      const m = l ? l + " " + w : w;
+      if (x.measureText(m).width > W - 160 && l) {
+        lines.push(l);
+        l = w;
+      } else l = m;
+    }
+    lines.push(l);
+  } while (fs > 40 && (lines.length * fs * 1.16 > max || lines.some((l) => x.measureText(l).width > W - 160)));
+  x.fillStyle = t.ink;
+  x.textBaseline = "alphabetic";
+  const lh = fs * 1.16, y = y0 + (max - lines.length * lh) / 2 + fs * 0.9;
+  lines.forEach((l, i) => x.fillText(l, 80, y + i * lh));
+  const top = H > 1500 ? 190 : 116;
+  x.font = `58px ${F}`;
+  x.fillText("Roast Factory 🔥", 80, top + 14);
+  x.font = "600 32px Figtree,sans-serif";
+  x.fillText("Big laughs. Zero bad words.", 80, top + 62);
+  x.save();
+  x.translate(W - 150, top + 8);
+  x.rotate(0.12);
+  x.strokeStyle = t.ink;
+  x.lineWidth = 7;
+  x.beginPath();
+  x.roundRect ? x.roundRect(-72, -50, 144, 100, 18) : x.rect(-72, -50, 144, 100);
+  x.stroke();
+  x.textAlign = "center";
+  x.font = `64px ${F}`;
+  x.fillText("PG", 0, 23);
+  x.restore();
+}
+function ShareSheet({ r, close }) {
+  const a = useApp(), [t, setT] = useLive("card", "grill"), [z, setZ] = useLive("size", "post"), [img, setImg] = useState(""), cv = useRef(null), panel = useRef(null), theme = CARDS.find((c) => c.id === t);
+  useEffect(() => {
+    let on = true;
+    cv.current = cv.current || document.createElement("canvas");
+    const draw = () => {
+      if (on) {
+        paint(cv.current, r.text, theme, SIZES.find((s) => s.id === z).h);
+        setImg(cv.current.toDataURL("image/png"));
+      }
+    };
+    draw();
+    tryDo(() => Promise.all([document.fonts.load('60px "Bagel Fat One"'), document.fonts.load("600 32px Figtree")]).then(draw, () => {
+    }));
+    return () => {
+      on = false;
+    };
+  }, [t, z, r.id]);
+  useEffect(() => {
+    a.bump("cards");
+    const was = document.activeElement;
+    panel.current.focus();
+    document.body.style.overflow = "hidden";
+    const k = (e) => {
+      if (e.key === "Escape") close();
+      if (e.key === "Tab") {
+        const f = [...panel.current.querySelectorAll("button,a")], i = f.indexOf(document.activeElement);
+        if (e.shiftKey && i <= 0) {
+          e.preventDefault();
+          f[f.length - 1].focus();
+        } else if (!e.shiftKey && i === f.length - 1) {
+          e.preventDefault();
+          f[0].focus();
+        }
+      }
+    };
+    addEventListener("keydown", k);
+    return () => {
+      removeEventListener("keydown", k);
+      document.body.style.overflow = "";
+      was && was.focus && was.focus();
+    };
+  }, []);
+  const blob = () => new Promise((y, n) => cv.current.toBlob((b) => b ? y(b) : n(), "image/png")), cap = captionOf(r), hold = "Press and hold the picture (or right-click it) to save it.";
+  const save = async () => {
+    if (!downloads && !window.claude) {
+      const l = document.createElement("a");
+      l.href = img;
+      l.download = "roast-factory-card.png";
+      document.body.append(l);
+      l.click();
+      l.remove();
+      return a.toast("Card saved to your downloads");
+    }
+    if (!downloads) return a.toast(hold);
+    try {
+      await downloads.save({ filename: "roast-factory-card.png", data: await blob() });
+      a.toast("Card saved");
+    } catch (e) {
+      if (e && e.code !== "declined") a.toast(hold);
+    }
+  };
+  const copyImg = async () => {
+    try {
+      await navigator.clipboard.write([new ClipboardItem({ "image/png": blob() })]);
+      a.toast("Picture copied. Paste it anywhere.");
+    } catch (e) {
+      a.toast("This browser can’t copy pictures. " + hold);
+    }
+  };
+  const native = async () => {
+    try {
+      const f = new File([await blob()], "roast-factory-card.png", { type: "image/png" });
+      await navigator.share(navigator.canShare && navigator.canShare({ files: [f] }) ? { files: [f], text: cap } : { text: cap });
+    } catch (e) {
+      if (e && e.name !== "AbortError") a.copy(r, "Your phone’s share menu isn’t available here, so the roast was copied instead");
+    }
+  };
+  const q = encodeURIComponent(cap);
+  return /* @__PURE__ */ React.createElement("div", { className: "fixed inset-0 z-50 grid items-end bg-[#000a] sm:place-items-center sm:p-6", onClick: (e) => e.target === e.currentTarget && close() }, /* @__PURE__ */ React.createElement("div", { ref: panel, tabIndex: -1, role: "dialog", "aria-modal": "true", "aria-labelledby": "sht", className: "rise max-h-[94dvh] w-full max-w-4xl overflow-y-auto rounded-t-3xl bg-panel p-4 pb-[calc(16px+env(safe-area-inset-bottom))] outline-none sm:rounded-3xl sm:p-6" }, /* @__PURE__ */ React.createElement("div", { className: "mb-3 flex items-center justify-between" }, /* @__PURE__ */ React.createElement("h2", { id: "sht", className: "text-2xl" }, "Share this roast"), /* @__PURE__ */ React.createElement(Soft, { icon: "X", label: "Close", onClick: close, className: "w-11 !px-0" })), /* @__PURE__ */ React.createElement("div", { className: "grid gap-4 sm:grid-cols-[minmax(0,320px)_1fr]" }, /* @__PURE__ */ React.createElement("div", { className: "flex h-[38dvh] items-center justify-center sm:h-[60dvh]" }, img && /* @__PURE__ */ React.createElement("img", { src: img, alt: "Roast card: " + r.text, className: "block h-auto max-h-full w-auto max-w-full rounded-2xl" })), /* @__PURE__ */ React.createElement("div", { className: "grid content-start gap-3" }, /* @__PURE__ */ React.createElement("div", { role: "group", "aria-label": "Card color", className: "flex flex-wrap gap-2" }, CARDS.map((c) => /* @__PURE__ */ React.createElement("button", { key: c.id, "aria-label": c.name, title: c.name, "aria-pressed": t === c.id, onClick: () => {
+    SFX.tap();
+    setT(c.id);
+  }, className: "size-12 rounded-full border-4 " + (t === c.id ? "border-ink" : "border-line"), style: { background: `linear-gradient(180deg,${c.bg[0]} 45%,${c.f[1]} 46%,${c.f[2]})` } }))), /* @__PURE__ */ React.createElement(Chips, { label: "Card shape", items: SIZES, value: z, onChange: setZ }), /* @__PURE__ */ React.createElement(Big, { icon: "Download", onClick: save }, "Save picture"), /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-2 gap-2" }, /* @__PURE__ */ React.createElement(Soft, { icon: "Image", onClick: copyImg }, "Copy picture"), /* @__PURE__ */ React.createElement(Soft, { icon: "Copy", onClick: () => a.copy(r) }, "Copy text")), typeof navigator.share === "function" && /* @__PURE__ */ React.createElement(Soft, { icon: "Smartphone", onClick: native }, "Open my phone’s share menu"), /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-3 gap-2" }, [["WhatsApp", "https://wa.me/?text=" + q], ["X", "https://x.com/intent/post?text=" + q], ["Threads", "https://www.threads.net/intent/post?text=" + q]].map(([l, h]) => /* @__PURE__ */ React.createElement("a", { key: l, href: h, target: "_blank", rel: "noopener noreferrer", className: "flex min-h-11 items-center justify-center rounded-xl border-2 border-line px-2 font-semibold hover:bg-raise" }, l))), /* @__PURE__ */ React.createElement("p", { className: "text-sm text-dim" }, "Share it with people who’ll laugh too. Leave real names off public posts.")))));
+}
+const TABS = [["roast", "Flame", "Roast"], ["battle", "Swords", "Battle"], ["party", "PartyPopper", "Party"], ["favorites", "Heart", "Favorites"], ["settings", "Settings", "Settings"]];
+const EMBERS = Array.from({ length: 14 }, (_, i) => ({ left: i * 7.3 + rnd(0, 4) + "%", width: rnd(4, 9), height: rnd(4, 9), animationDuration: rnd(7, 14) + "s", animationDelay: -rnd(0, 14) + "s", "--dx": rnd(-50, 50) + "px" }));
+function Shell() {
+  const [s, setS] = useState(load), [tab, setTab] = useLive("tab", "roast"), [jump, setJump] = useState(""), [toastMsg, setToast] = useState(null), [talking, setTalking] = useState(null), [card, setCard] = useState(null), tt = useRef(0);
+  const set = useCallback((p) => setS((o) => ({ ...o, ...typeof p === "function" ? p(o) : p })), []);
+  soundOn = s.sound;
+  useEffect(() => {
+    tryDo(() => localStorage.setItem(KEY, JSON.stringify(s)));
+  }, [s]);
+  useEffect(() => {
+    const c = document.documentElement;
+    c.classList.toggle("lite", s.lite);
+    c.classList.toggle("calm", !s.motion);
+    c.classList.toggle("lively", s.motion);
+    c.dataset.skin = s.skin;
+  }, [s.lite, s.motion, s.skin]);
+  const toast = (m, undo) => {
+    clearTimeout(tt.current);
+    setToast({ m, undo, k: Date.now() });
+    tt.current = setTimeout(() => setToast(null), undo ? 5e3 : 3200);
+  };
+  useEffect(() => {
+    const got = BADGES.filter((b) => !s.badges.includes(b.id) && b.at(s)[0] >= b.at(s)[1]);
+    if (!got.length) return;
+    set((o) => ({ badges: [.../* @__PURE__ */ new Set([...o.badges, ...got.map((b) => b.id)])] }));
+    const k = SKINS.find((x) => got.some((b) => b.id === x.badge));
+    setTimeout(() => {
+      SFX.win();
+      confetti();
+      toast(`🏅 ${got[0].name}!${k ? ` ${k.name} fire unlocked in Settings.` : ""}`);
+    }, 700);
+  }, [s]);
+  const go = (t, j = "") => {
+    SFX.tap();
+    stopSpeech();
+    setTalking(null);
+    setJump(j);
+    setTab(t);
+    scrollTo(0, 0);
+  };
+  const slim = (r) => ({ id: r.id, text: r.text, category: r.category, age: r.age, level: r.level, at: r.at });
+  const api = {
+    s,
+    set,
+    go,
+    jump,
+    toast,
+    talking,
+    record: (r) => set((o) => ({ count: o.count + 1, history: [slim(r), ...o.history].slice(0, 60), stats: { ...o.stats, hot: o.stats.hot + (r.level === 3 ? 1 : 0), cats: o.stats.cats.includes(r.category) ? o.stats.cats : [...o.stats.cats, r.category] } })),
+    bump: (k) => set((o) => ({ stats: { ...o.stats, [k]: o.stats[k] + 1 } })),
+    copy: async (r, m) => {
+      SFX.tap();
+      toast(await copyText(captionOf(r)) ? m || "Copied. Go get your laugh." : "Copying is blocked here. Press and hold the text to select it.");
+    },
+    share: (r) => {
+      SFX.tap();
+      setCard(r);
+    },
+    fav: (r) => {
+      const on = s.favs.some((f) => f.id === r.id);
+      on ? SFX.tap() : SFX.ding();
+      set((o) => ({ favs: on ? o.favs.filter((f) => f.id !== r.id) : [{ ...slim(r), at: Date.now() }, ...o.favs] }));
+      toast(on ? "Removed from favorites" : "Saved to favorites");
+    },
+    talk: async (r) => {
+      if (talking === r.id) {
+        stopSpeech();
+        setTalking(null);
+        return;
+      }
+      setTalking(r.id);
+      const ok = await speak(r.text, s);
+      setTalking((t) => t === r.id ? null : t);
+      if (!ok) toast("This device has no voice for reading aloud. You’ll have to do your best announcer impression.");
+      else if (r.id !== "test") api.bump("spoken");
+    }
+  };
+  const View = { roast: RoastTab, battle: BattleTab, party: PartyTab, favorites: FavTab, settings: SettingsTab }[tab] || RoastTab;
+  return /* @__PURE__ */ React.createElement(App.Provider, { value: api }, s.motion && /* @__PURE__ */ React.createElement("div", { "aria-hidden": "true", className: "pointer-events-none fixed inset-0 overflow-hidden" }, EMBERS.map((e, i) => /* @__PURE__ */ React.createElement("i", { key: i, className: "ember", style: e }))), /* @__PURE__ */ React.createElement("header", { className: "sticky top-0 z-30 bg-bg/95 pt-[env(safe-area-inset-top)]" }, /* @__PURE__ */ React.createElement("div", { className: "mx-auto flex max-w-6xl items-center gap-2 px-4 py-2.5" }, /* @__PURE__ */ React.createElement("button", { onClick: () => go("roast"), "aria-label": "Roast Factory home", className: "flex flex-1 items-center gap-2 text-left" }, /* @__PURE__ */ React.createElement(Icon, { n: "Flame", size: 32, fill: "var(--f1)", className: "text-f3" }), /* @__PURE__ */ React.createElement("span", null, /* @__PURE__ */ React.createElement("b", { className: "firetext block font-display text-[1.45rem] leading-none font-normal whitespace-nowrap" }, "Roast Factory"), /* @__PURE__ */ React.createElement("span", { className: "block text-[13px] leading-tight whitespace-nowrap text-dim" }, "Big laughs. Zero bad words."))), /* @__PURE__ */ React.createElement(Soft, { icon: s.sound ? "Volume2" : "VolumeX", label: s.sound ? "Mute sounds" : "Turn sounds on", onClick: () => set({ sound: !s.sound }), className: "w-11 !px-0" }), /* @__PURE__ */ React.createElement(Soft, { icon: s.lite ? "Moon" : "Sun", label: s.lite ? "Dark mode" : "Light mode", onClick: () => set({ lite: !s.lite }), className: "w-11 !px-0 max-sm:hidden" }), /* @__PURE__ */ React.createElement("claude-share", null))), /* @__PURE__ */ React.createElement("main", { key: tab, className: "rise relative mx-auto max-w-6xl px-4 pt-2 pb-[calc(116px+env(safe-area-inset-bottom))]" }, /* @__PURE__ */ React.createElement(View, null)), /* @__PURE__ */ React.createElement("nav", { "aria-label": "Main", className: "fixed inset-x-0 bottom-0 z-30 border-t-2 border-line bg-panel pb-[env(safe-area-inset-bottom)] sm:bottom-4 sm:mx-auto sm:max-w-xl sm:rounded-3xl sm:border-2 sm:pb-0" }, /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-5 p-1.5" }, TABS.map(([id, ic, l]) => /* @__PURE__ */ React.createElement("button", { key: id, "aria-current": tab === id ? "page" : void 0, onClick: () => go(id), className: "flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl text-[13px] font-semibold transition-colors " + (tab === id ? "fire" : "text-dim hover:text-ink") }, /* @__PURE__ */ React.createElement(Icon, { n: ic, size: 23 }), l)))), /* @__PURE__ */ React.createElement("div", { role: "status", "aria-live": "polite", className: "pointer-events-none fixed inset-x-4 top-[calc(74px+env(safe-area-inset-top))] z-[60] grid justify-items-center" }, toastMsg && /* @__PURE__ */ React.createElement("div", { key: toastMsg.k, className: "pop pointer-events-auto flex max-w-md items-center gap-3 rounded-2xl bg-[#fff6e4] px-4 py-3 font-semibold text-char shadow-xl" }, toastMsg.m, toastMsg.undo && /* @__PURE__ */ React.createElement("button", { className: "min-h-8 underline", onClick: () => {
+    toastMsg.undo();
+    setToast(null);
+  } }, "Undo"))), card && /* @__PURE__ */ React.createElement(ShareSheet, { r: card, close: () => setCard(null) }));
+}
+function boot(live) {
+  LIVE = live || {};
+  E.seed(tryDo(() => load().history.map((h) => h.text), []));
+  ReactDOM.createRoot(document.getElementById("root")).render(/* @__PURE__ */ React.createElement(Shell, null));
+}
+{
+  const hot = window.claude && window.claude.hot;
+  if (hot && hot.snapshot) hot.snapshot(() => LIVE);
+  hot && hot.ready ? hot.ready(boot) : boot(hot && hot.data);
+}
+
+</script>
+</body>
+</html>
